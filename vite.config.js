@@ -8,6 +8,7 @@ import blog from './build/blog.js';
 import seo from './build/seo.js';
 import preloadFont from './build/preloadFont.js';
 import preloadPortrait from './build/preloadPortrait.js';
+import resumeAlias from './build/resumeAlias.js';
 
 // https://vite.dev/config/
 export default defineConfig({
@@ -23,6 +24,7 @@ export default defineConfig({
     seo(),
     preloadFont(),
     preloadPortrait(),
+    resumeAlias(),
   ],
   // The size of each resume (English, French), shown beside its download link, read from the files
   // at build time so it stays right when a PDF is replaced

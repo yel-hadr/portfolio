@@ -45,7 +45,7 @@ experience and education details.
   - WePartner now uses the resume's description and dates (Software Engineering Intern, May–Nov 2025: the Directorate of Rural Affairs information system, Wefree V2).
   - Education keeps 42 Paris (RNCP Level 7, Sept 2026).
   - Legaliox keeps "Lead Backend Engineer & DevOps Infrastructure Lead".
-  - The PDF's "Mai 2025" is left to the owner to correct.
+  - The PDF's "Mai 2025" is corrected: the English resume, rebuilt from `resume/Youssef_Elhadraoui_Resume_EN.tex`, says "May 2025".
 - **M3:** the 3D views' focus ring now sits on a band of the page background (`viewFocusRing` in `src/styles.js`), so it keeps its contrast over any scene.
 - **M5:** French text uses a non-breaking space before `: ; ? !`. This covers 155 places in the FR locales (string values only, not keys) and 51 places in the FR blog posts (code blocks and spans left alone).
 - **M6, content:**
@@ -61,7 +61,7 @@ experience and education details.
 
 ## Needs the owner
 
-- **H4, what is left: the resume PDF.** The site now follows the owner's decisions (see above). The English PDF still says "Mai 2025" for "May 2025": the owner fixes it in `public/Youssef_Elhadraoui_Resume.pdf`.
+- **H4, closed.** The site follows the owner's decisions (see above), and the English PDF (`public/Youssef_Elhadraoui_Resume_EN.pdf`, built from `resume/Youssef_Elhadraoui_Resume_EN.tex`) says "May 2025".
 - **R1 (owner will do it).** Add a Vercel Firewall rate-limit rule on `/api/contact` (for example 10 requests per minute per IP). It applies before the function, in every instance.
 - **R3 (owner will do it).** Check Safari on a Mac or an iPhone (or a cloud browser service). WebKit could not run here.
 
