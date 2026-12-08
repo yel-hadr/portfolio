@@ -42,7 +42,8 @@
       "description": "GitHub, LinkedIn et e-mail"
     },
     "resume": {
-      "description": "Télécharger mon CV (PDF)"
+      "args": "[en|fr]",
+      "description": "Télécharger mon CV (PDF), en français ou en anglais"
     },
     "goto": {
       "args": "<section>",
@@ -89,7 +90,7 @@
   },
   "whoami": {
     "name": "{name}, alias {alias}",
-    "oneLiner": "Ingénieur logiciel orienté backend et infrastructure (UM6P-1337, réseau 42)."
+    "oneLiner": "Ingénieur logiciel orienté backend et infrastructure (42 Paris, réseau 42)."
   },
   "about": {
     "title": "À propos",
@@ -153,7 +154,12 @@
   "resume": {
     "downloading": "Téléchargement de {file}…",
     "fallback": "Rien ne se passe ? {link}",
-    "open": "Ouvrir le PDF"
+    "open": "Ouvrir le PDF",
+    "unknown": "Pas de CV en « {value} ». Utilisez en ou fr.",
+    "other": {
+      "en": "En anglais : {cmd}",
+      "fr": "En français : {cmd}"
+    }
   },
   "goto": {
     "sections": "Sections : {list}",

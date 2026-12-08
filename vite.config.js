@@ -24,12 +24,18 @@ export default defineConfig({
     preloadFont(),
     preloadPortrait(),
   ],
-  // The resume's size, shown beside its download link, read from the file at build time so it
-  // stays right when the PDF is replaced
+  // The size of each resume (English, French), shown beside its download link, read from the files
+  // at build time so it stays right when a PDF is replaced
   define: {
     'import.meta.env.RESUME_KB': JSON.stringify(
-      Math.round(
-        statSync(resolve(import.meta.dirname, 'public/Youssef_Elhadraoui_Resume.pdf')).size / 1024
+      Object.fromEntries(
+        Object.entries({ en: 'Resume_EN', fr: 'CV_FR' }).map(([lang, name]) => [
+          lang,
+          Math.round(
+            statSync(resolve(import.meta.dirname, `public/Youssef_Elhadraoui_${name}.pdf`)).size /
+              1024
+          ),
+        ])
       )
     ),
   },

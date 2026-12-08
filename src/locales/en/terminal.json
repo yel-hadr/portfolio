@@ -42,7 +42,8 @@
       "description": "GitHub, LinkedIn and email"
     },
     "resume": {
-      "description": "Download my resume (PDF)"
+      "args": "[en|fr]",
+      "description": "Download my resume (PDF), in English or French"
     },
     "goto": {
       "args": "<section>",
@@ -89,7 +90,7 @@
   },
   "whoami": {
     "name": "{name}, aka {alias}",
-    "oneLiner": "Software engineer focused on backend and infrastructure (UM6P-1337, 42 Network)."
+    "oneLiner": "Software engineer focused on backend and infrastructure (42 Paris, 42 Network)."
   },
   "about": {
     "title": "About",
@@ -153,7 +154,12 @@
   "resume": {
     "downloading": "Downloading {file}…",
     "fallback": "Nothing happened? {link}",
-    "open": "Open the PDF"
+    "open": "Open the PDF",
+    "unknown": "No resume in “{value}”. Use en or fr.",
+    "other": {
+      "en": "In English: {cmd}",
+      "fr": "In French: {cmd}"
+    }
   },
   "goto": {
     "sections": "Sections: {list}",

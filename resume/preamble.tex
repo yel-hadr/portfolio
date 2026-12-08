@@ -1,0 +1,72 @@
+% Shared layout of the two resumes (Youssef_Elhadraoui_Resume_EN.tex, Youssef_Elhadraoui_CV_FR.tex):
+% Utopia for the text, Nimbus Sans (helvet) for the subtitle and section titles, A4 with 1.45 cm side
+% margins and 1 cm at the top. Each document loads it with \input{preamble} after \documentclass.
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[french,english]{babel}
+\frenchsetup{StandardLists=true} % keep the bullets in French lists (babel-french uses dashes)
+\renewcommand{\rmdefault}{put} % Adobe Utopia (psnfss), as in the published PDF
+\usepackage[scaled=0.92]{helvet}
+\usepackage[a4paper,hmargin=1.45cm,top=1cm,bottom=1.45cm]{geometry}
+\usepackage[dvipsnames]{xcolor}
+\usepackage{enumitem}
+\usepackage{tabularx}
+\usepackage{microtype}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdfauthor={Youssef El Hadraoui}}
+
+% Colors of the published PDF
+\definecolor{accent}{RGB}{31,58,95}   % name, section titles, roles
+\definecolor{ink}{RGB}{26,26,26}      % body text
+\definecolor{muted}{RGB}{78,78,78}    % dates, places, subtitle, contacts
+\definecolor{faint}{RGB}{175,175,175} % rules, separators, bullets
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\AtBeginDocument{\color{ink}}
+
+\setlist[itemize]{
+  leftmargin=1.15em, labelsep=0.45em, itemsep=1pt, parsep=0pt, topsep=2pt, partopsep=0pt,
+  label={\color{faint}\small$\bullet$}
+}
+
+% ---------------------------------------------------------------- building blocks
+\newcommand{\dotsep}{\enspace\textbullet\enspace}
+\newcommand{\contactsep}{\enspace{\color{faint}\textbf{|}}\enspace}
+
+% #1: the subtitle under the name
+\newcommand{\Header}[1]{%
+  % \centering, not the center environment: its list spacing would push the page down
+  {\centering
+    {\fontsize{24.8}{28}\selectfont\bfseries\color{accent}Youssef El Hadraoui}\par
+    \vspace{4pt}
+    {\sffamily\fontsize{8.25}{10}\selectfont\color{muted}#1}\par
+    \vspace{9pt}
+    {\footnotesize\color{muted}%
+      \href{tel:+33752946508}{+33 7 52 94 65 08}\contactsep
+      \href{mailto:youssefelhadraoui99@gmail.com}{youssefelhadraoui99@gmail.com}\contactsep
+      \href{https://linkedin.com/in/youssef-el-hadraoui}{linkedin.com/in/youssef-el-hadraoui}\contactsep
+      \href{https://github.com/yel-hadr}{github.com/yel-hadr}\contactsep
+      \href{https://yel-hadr.github.io}{yel-hadr.github.io}}\par}
+  \vspace{4pt}}
+
+% #1: the title, set in capitals in small bold sans, over a hairline
+\newcommand{\Section}[1]{%
+  \par\vspace{7pt}
+  {\sffamily\bfseries\fontsize{7.33}{9}\selectfont\color{accent}\MakeUppercase{#1}}\par
+  \vspace{1pt}{\color{faint}\hrule height 0.4pt}\vspace{5pt}}
+
+% #1 organization, #2 dates, #3 role (italic), #4 place
+\newcommand{\Entry}[4]{%
+  \par\vspace{3pt}
+  {\bfseries #1}\hfill{\small\color{muted}#2}\par
+  \vspace{1pt}
+  {\small\itshape\color{accent}#3}\hfill{\small\color{muted}#4}\par}
+
+% Skills: bold label, then the list
+\newenvironment{Skills}{%
+  \small\renewcommand{\arraystretch}{1.12}%
+  \tabularx{\linewidth}{@{}>{\bfseries}p{2.75cm}X@{}}}{\endtabularx}
+

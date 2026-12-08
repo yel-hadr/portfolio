@@ -1,0 +1,87 @@
+% Youssef El Hadraoui : CV en français. L'anglais est Youssef_Elhadraoui_Resume_EN.tex ; les deux
+% partagent preamble.tex. Le site propose les deux (person.resume dans src/constans/index.js).
+%
+% Build (any TeX Live or MiKTeX; or Overleaf with the pdfLaTeX compiler, uploading preamble.tex too):
+%   pdflatex Youssef_Elhadraoui_CV_FR.tex
+%   cp Youssef_Elhadraoui_CV_FR.pdf ../public/
+% or, without a TeX installation: tectonic Youssef_Elhadraoui_CV_FR.tex
+\documentclass[10pt,a4paper]{article}
+\input{preamble}
+\hypersetup{pdftitle={Youssef El Hadraoui - CV}, pdflang={fr-FR}}
+
+\begin{document}
+\selectlanguage{french}
+
+\Header{Ingénieur Backend \& DevOps\dotsep Python / Django / Kubernetes}
+
+\Section{Profil}
+Ingénieur logiciel orienté backend et infrastructure, étudiant à 42 Paris (réseau 42). Je conçois
+des plateformes SaaS multi-tenant en Django/Python et les exploite de bout en bout : architecture
+applicative, Kubernetes (k3s), GitOps et observabilité. Expérience de coordination d'équipe sur un
+produit en production.
+
+\Section{Expérience professionnelle}
+\Entry{Legaliox --- Plateforme SaaS de conformité réglementaire}{2025 --- présent}
+  {Chef de projet \& Ingénieur Backend / DevOps\dotsep Équipe de 6 (freelance)}{Maroc}
+\begin{itemize}
+  \item Double rôle : cadrage produit, découpage des lots et coordination d'une équipe de 6, en
+    parallèle du développement du backend.
+  \item Architecture \textbf{multi-tenant à isolation par schéma PostgreSQL}
+    (\texttt{django-tenants}) et APIs REST Django 5 / Django Ninja / Pydantic v2, structurées en
+    couches routes--schémas--services.
+  \item Modules métier : veille réglementaire, évaluations de conformité, scoring de risques, audits
+    et notifications pilotées par un moteur de règles ; traitements asynchrones via
+    \textbf{Celery + Redis}.
+  \item Sécurité : JWT, 2FA, RBAC et permissions au niveau objet --- audit complet de la couche
+    d'autorisation et correction des décorateurs en \textit{fail-open}.
+  \item Infrastructure : migration de Docker Compose vers un cluster \textbf{k3s} déployé en
+    \textbf{GitOps avec ArgoCD}, pipeline de logs JSON structurés intégré à une stack
+    \textbf{Loki / Grafana}, CI GitHub Actions et suite de tests pytest.
+\end{itemize}
+
+\Entry{WePartner}{Mai 2025 --- Nov 2025}{Stagiaire Ingénieur Logiciel}{Maroc}
+\begin{itemize}
+  \item Accompagnement à la digitalisation du système d'information de la \textbf{Direction des
+    Affaires Rurales} (Ministère de l'Intérieur) : analyse de l'existant et conception des processus
+    cibles.
+  \item Diagnostic technique et développement de la \textbf{V2 de Wefree}, plateforme digitale
+    communautaire dédiée aux freelances.
+\end{itemize}
+
+\Entry{Infinitive Byte}{Fév 2025 --- Avr 2025}{Stagiaire Ingénieur Logiciel}{Tétouan, Maroc}
+\begin{itemize}
+  \item Système d'agrégation de données temps réel (Python, Redis) et dashboard d'administration
+    Django réduisant de 65~\% les temps de requête.
+  \item Automatisation des déploiements via GitHub Actions et mise en place d'une stack de monitoring
+    Grafana / Prometheus.
+\end{itemize}
+
+\Section{Compétences techniques}
+\begin{Skills}
+  Langages      & Python, C/C++, JavaScript, Bash, SQL \\
+  Backend       & Django, Django Ninja, Pydantic, FastAPI, Celery, API REST\dotsep PostgreSQL, Redis, MariaDB \\
+  DevOps        & Docker, Kubernetes (k3s), ArgoCD / GitOps, GitHub Actions, NGINX, Gunicorn, AWS, DigitalOcean \\
+  Observabilité & Grafana, Loki, Promtail / Alloy, Prometheus, logs JSON structurés \\
+  Qualité       & pytest, factory-boy, coverage, Black, flake8, Git, GDB \\
+  Langues       & Arabe (natif)\dotsep Français (courant)\dotsep Anglais (professionnel) \\
+\end{Skills}
+
+\Section{Projets académiques}
+\begin{itemize}
+  \item \textbf{Inception-of-Things} --- cluster \textbf{K3s} multi-nœuds provisionné par Vagrant,
+    déploiement continu en GitOps (ArgoCD, Gitea auto-hébergé).
+  \item \textbf{Transcendence} --- application full-stack Django/JS : jeu multijoueur temps réel
+    (WebSockets), tournois, chat, stack conteneurisée.
+  \item \textbf{Cub3D} --- moteur de rendu 3D temps réel en C par raycasting (textures, parsing de
+    cartes, mémoire validée Valgrind).
+\end{itemize}
+
+\Section{Formation}
+\Entry{42 Paris (réseau 42)}{2022 --- 2027}
+  {Certification RNCP Niveau 7 --- Génie Logiciel\dotsep Coordination de 3 équipes agiles (5--7 pers.)}
+  {Paris, France}
+\begin{itemize}
+  \item Cursus 42 commencé à 1337 (UM6P) au Maroc, puis transfert à 42 Paris.
+\end{itemize}
+
+\end{document}

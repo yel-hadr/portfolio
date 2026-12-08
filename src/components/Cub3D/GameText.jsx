@@ -1,6 +1,7 @@
 import { useEffect, useEffectEvent, useRef, useState } from 'react';
 
 import { person } from '../../constans';
+import { useI18n } from '../../i18n/context';
 import { styles } from '../../styles';
 import ContactForm from '../ContactForm';
 import { GameInfo } from './GameHud';
@@ -38,6 +39,8 @@ const Entries = ({ entries }) => (
  * whose button takes focus again.
  */
 const GameText = ({ t, details, canPlay, returnTo, onRunDemo, onBack, onExit }) => {
+  // The resume in the page's language (the page's own button offers both)
+  const resume = person.resume[useI18n().lang] ?? person.resume.en;
   const headingRef = useRef(null);
   const demoButtons = useRef({});
   const [contact, setContact] = useState(false);
@@ -160,7 +163,7 @@ const GameText = ({ t, details, canPlay, returnTo, onRunDemo, onBack, onExit }) 
             </button>
           )}
           {/* The resume, always in reach */}
-          <a href={person.resume} download className={styles.buttonGhost}>
+          <a href={resume} download className={styles.buttonGhost}>
             {t('demos.game.mission.resume')}
           </a>
           <button
@@ -182,7 +185,7 @@ const GameText = ({ t, details, canPlay, returnTo, onRunDemo, onBack, onExit }) 
           <h5 className='mt-4 font-bold'>{t('demos.game.hub.links')}</h5>
           <ul className='mt-2 flex flex-wrap gap-3'>
             <li>
-              <a href={person.resume} download className={styles.buttonGhost}>
+              <a href={resume} download className={styles.buttonGhost}>
                 {t('demos.game.mission.resume')}
               </a>
             </li>

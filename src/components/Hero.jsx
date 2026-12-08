@@ -148,8 +148,9 @@ const Hero = ({ onEnterGame }) => {
                   </m.a>
                 </Magnetic>
                 <Magnetic>
-                  {/* Below xs the size would wrap under the label: read, not shown */}
-                  <ResumeLink metaClassName='sr-only xs:not-sr-only' />
+                  {/* Where the size would wrap under the label (below xs, and from sm to md,
+                      where the pair sits side by side in one column), it is read, not shown */}
+                  <ResumeLink metaClassName='sr-only xs:not-sr-only sm:sr-only md:not-sr-only' />
                 </Magnetic>
               </div>
               <a

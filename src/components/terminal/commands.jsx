@@ -2,7 +2,14 @@
 // (or null). ctx: { t, lang, setLang, theme, setTheme, history, close, reduced, startGame }.
 import { blogPath, blogPosts, feedPath } from 'virtual:blog-posts';
 
-import { education, experiences, person, projects, typingChallenge } from '../../constans';
+import {
+  education,
+  experiences,
+  person,
+  projects,
+  resumeFile,
+  typingChallenge,
+} from '../../constans';
 import { dictionaries } from '../../i18n/dictionaries';
 import { tagName } from '../../i18n/context';
 import { closest, completeWord, normalize } from './helpers';
@@ -30,8 +37,6 @@ const sectionAliases = {
 const sectionIds = ['about', 'experience', 'tech', 'works', 'education', 'blog', 'contact'];
 // Shown in listings and offered by Tab: the canonical id plus the French name where it differs
 const sectionNames = [...sectionIds, 'projects', 'projets', 'formation', 'a-propos'];
-
-const RESUME_FILE = 'Youssef_Elhadraoui_Resume.pdf';
 
 const arr = (value) => (Array.isArray(value) ? value : []);
 const stripScheme = (url) => url.replace(/^https?:\/\/(www\.)?/, '');
@@ -309,21 +314,40 @@ export const COMMANDS = [
   {
     name: 'resume',
     aliases: ['cv'],
-    run: (_, { t }) => {
-      download(person.resume, RESUME_FILE);
+    args: true,
+    // `resume` alone: the page's language; `resume fr` / `resume en`: that one
+    run: ({ args }, { t, lang }) => {
+      const pick = args[0] ? LANG_ARGS[normalize(args[0])] : lang;
+      if (!pick)
+        return (
+          <Block>
+            <ErrorLine>{t('terminal.resume.unknown', { value: args[0] })}</ErrorLine>
+            {usageLine(t, 'resume')}
+          </Block>
+        );
+      const other = pick === 'fr' ? 'en' : 'fr';
+      download(person.resume[pick], resumeFile[pick]);
       return (
         <Block>
-          <p className='text-success'>{t('terminal.resume.downloading', { file: RESUME_FILE })}</p>
+          <p className='text-success'>
+            {t('terminal.resume.downloading', { file: resumeFile[pick] })}
+          </p>
           <Muted>
             <Rich
               text={t('terminal.resume.fallback')}
               values={{
                 link: (
-                  <ExtLink href={person.resume} newTab={t('terminal.newTab')}>
+                  <ExtLink href={person.resume[pick]} newTab={t('terminal.newTab')}>
                     {t('terminal.resume.open')}
                   </ExtLink>
                 ),
               }}
+            />
+          </Muted>
+          <Muted>
+            <Rich
+              text={t(`terminal.resume.other.${other}`)}
+              values={{ cmd: <Cmd>{`resume ${other}`}</Cmd> }}
             />
           </Muted>
         </Block>
@@ -595,7 +619,7 @@ export const findCommand = (word) => {
 /** The closest command word for an obvious typo, or null */
 export const suggestCommand = (word) => closest(word, allWords);
 
-/** Tab completion of the command, or of the argument of goto/cd, lang and theme */
+/** Tab completion of the command, or of the argument of goto/cd, lang, resume and theme */
 export const complete = (value) => {
   const words = value.trimStart().split(/\s+/);
   if (words.length === 1) return completeWord(value, completable);
@@ -604,6 +628,7 @@ export const complete = (value) => {
   const options = {
     goto: sectionNames,
     lang: ['en', 'fr'],
+    resume: ['en', 'fr'],
     theme: ['light', 'dark', 'clair', 'sombre'],
   }[name];
   return options ? completeWord(value, options) : { value, matches: [] };
