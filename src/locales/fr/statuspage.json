@@ -119,7 +119,8 @@
   },
   "names": {
     "portfolio": "Portfolio",
-    "resume": "CV (PDF)",
+    "resume": "CV (PDF, anglais)",
+    "resume-fr": "CV (PDF, français)",
     "blog-feed": "Flux RSS du blog",
     "github-api": "API GitHub",
     "portfolio-cicd": "Pipeline CI/CD",

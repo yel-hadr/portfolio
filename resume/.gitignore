@@ -1,4 +1,4 @@
-# pdflatex output: the published copy is public/Youssef_Elhadraoui_Resume.pdf
+# pdflatex output: the published copies are public/Youssef_Elhadraoui_Resume_EN.pdf and _CV_FR.pdf
 *.aux
 *.log
 *.out

@@ -39,7 +39,10 @@
   },
   "resume": {
     "label": "Télécharger mon CV",
-    "meta": "PDF · {size} Ko"
+    "meta": "PDF · {size} Ko",
+    "other": "EN",
+    "otherName": "Version anglaise",
+    "otherMeta": "version anglaise, PDF · {size} Ko"
   },
   "eyebrows": {
     "about": "Profil",
@@ -168,12 +171,13 @@
   "education": {
     "title": "Formation.",
     "items": {
-      "school1337": {
-        "school": "1337 / UM6P (réseau 42)",
+      "school42": {
+        "school": "42 Paris (réseau 42)",
         "degree": "RNCP niveau 7, génie logiciel",
         "date": "2022 – 2027 (prévu)",
         "points": [
-          "Cursus entre pairs, par projets : C et C++, processus et signaux UNIX, réseau, graphisme et conteneurs avec Docker."
+          "Cursus entre pairs, par projets : C et C++, processus et signaux UNIX, réseau, graphisme et conteneurs avec Docker.",
+          "Cursus commencé à 1337 (UM6P) au Maroc, puis transfert à 42 Paris."
         ]
       }
     }

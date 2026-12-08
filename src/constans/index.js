@@ -13,6 +13,12 @@ import {
   reactjs,
 } from '../assets';
 
+// The resume in each language, as it is saved: public/<file>, built from resume/*.tex
+export const resumeFile = {
+  en: 'Youssef_Elhadraoui_Resume_EN.pdf',
+  fr: 'Youssef_Elhadraoui_CV_FR.pdf',
+};
+
 // Language-independent facts. All user-facing text (title, summary, descriptions...) lives in
 // the dictionaries in src/locales/<lang>/core.json, keyed by the ids below.
 export const person = {
@@ -21,8 +27,12 @@ export const person = {
   email: 'youssefelhadraoui99@gmail.com',
   linkedin: 'https://www.linkedin.com/in/youssef-el-hadraoui',
   github: 'https://github.com/yel-hadr',
-  // public/Youssef_Elhadraoui_Resume.pdf, resolved against Vite's base path
-  resume: `${import.meta.env.BASE_URL}Youssef_Elhadraoui_Resume.pdf`,
+  // The resume's URL in each language, resolved against Vite's base path. The visitor picks
+  // either: ResumeLink offers the page's language first and the other beside it
+  resume: {
+    en: `${import.meta.env.BASE_URL}${resumeFile.en}`,
+    fr: `${import.meta.env.BASE_URL}${resumeFile.fr}`,
+  },
 };
 
 // Labels: nav.<id> in the dictionaries
@@ -225,7 +235,7 @@ const projects = [
 ];
 
 // School, degree, date and points: education.items.<id> (the school's name differs in French)
-const education = [{ id: 'school1337' }];
+const education = [{ id: 'school42' }];
 
 // Terminal challenge (`game` in the terminal): the commands to type, by difficulty. Plain text
 // only, rendered as text nodes; edit freely.

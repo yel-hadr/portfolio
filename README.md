@@ -3,7 +3,7 @@
 Personal portfolio of Youssef El Hadraoui (Jebril), Software Engineer in cloud infrastructure and DevOps.
 
 **Live site:** https://yel-hadr.github.io/
-**Resume (PDF):** https://yel-hadr.github.io/Youssef_Elhadraoui_Resume.pdf. The site also has a "Download resume" button in the Hero and About sections.
+**Resume (PDF):** [English](https://yel-hadr.github.io/Youssef_Elhadraoui_Resume_EN.pdf) or [French](https://yel-hadr.github.io/Youssef_Elhadraoui_CV_FR.pdf). The site also has a "Download resume" button in the Hero and About sections that offers both.
 
 Built with Vite 6, React 19 (with the React Compiler), React Three Fiber 9 and drei 10 (one shared WebGL canvas), Tailwind CSS 4 and framer-motion 12. The background is a 2D-canvas interactive waves effect. The contact form sends through [Resend](https://resend.com/) from a small Vercel function (`contact-api/`).
 

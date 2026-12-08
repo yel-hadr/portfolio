@@ -39,7 +39,10 @@
   },
   "resume": {
     "label": "Download resume",
-    "meta": "PDF · {size} KB"
+    "meta": "PDF · {size} KB",
+    "other": "FR",
+    "otherName": "French version",
+    "otherMeta": "French version, PDF · {size} KB"
   },
   "eyebrows": {
     "about": "Profile",
@@ -168,12 +171,13 @@
   "education": {
     "title": "Education.",
     "items": {
-      "school1337": {
-        "school": "1337 / UM6P (42 Network)",
+      "school42": {
+        "school": "42 Paris (42 Network)",
         "degree": "RNCP Level 7, Software Engineering",
         "date": "2022 – 2027 (Expected)",
         "points": [
-          "Peer-to-peer, project-based curriculum: C and C++, UNIX processes and signals, networking, graphics and containers with Docker."
+          "Peer-to-peer, project-based curriculum: C and C++, UNIX processes and signals, networking, graphics and containers with Docker.",
+          "Started the curriculum at 1337 (UM6P) in Morocco, then transferred to 42 Paris."
         ]
       }
     }

@@ -18,8 +18,13 @@
     },
     {
       "id": "resume",
-      "name": "Resume (PDF)",
-      "url": "https://yel-hadr.github.io/Youssef_Elhadraoui_Resume.pdf"
+      "name": "Resume (PDF, English)",
+      "url": "https://yel-hadr.github.io/Youssef_Elhadraoui_Resume_EN.pdf"
+    },
+    {
+      "id": "resume-fr",
+      "name": "Resume (PDF, French)",
+      "url": "https://yel-hadr.github.io/Youssef_Elhadraoui_CV_FR.pdf"
     },
     {
       "id": "blog-feed",

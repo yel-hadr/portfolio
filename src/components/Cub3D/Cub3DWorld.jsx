@@ -30,6 +30,7 @@ import { readTheme, rgb } from '../../utils/themeColors';
 import ContactForm from '../ContactForm';
 import { GameLayer } from './Enemies';
 import { gameStorage, person } from '../../constans';
+import { useI18n } from '../../i18n/context';
 import { readBest, saveBest, saveFastest } from '../Games/storage';
 import { HIT_STOP_MS, frozen } from './freeze';
 import { readGameTheme } from './gameTheme';
@@ -1094,7 +1095,7 @@ const dossierKicker = (t, id, game) => {
 };
 // The command hub's dossier: the owner's briefing, the mission's progress (live, from the sections
 // read so far, the next one marked), the controls, and where to find the owner
-const hubDetail = (t, sections, keys) => {
+const hubDetail = (t, sections, keys, resumePdf) => {
   const next = sections.find(({ found }) => !found)?.id;
   return {
     lines: [t('demos.game.story'), t('demos.game.objective')],
@@ -1108,7 +1109,7 @@ const hubDetail = (t, sections, keys) => {
     controls: { heading: t('demos.game.hub.controls'), items: keys },
     linksHeading: t('demos.game.hub.links'),
     links: [
-      { href: person.resume, label: t('demos.game.mission.resume') },
+      { href: resumePdf, label: t('demos.game.mission.resume') },
       { href: person.github, label: t('demos.game.links.github') },
       { href: person.linkedin, label: t('demos.game.links.linkedin') },
     ],
@@ -1269,6 +1270,8 @@ const Cub3DWorld = ({
 }) => {
   const touch = useMediaQuery('(pointer: coarse)');
   const reduced = usePrefersReducedMotion();
+  // The resume in the page's language (the page's own button offers both)
+  const resumePdf = person.resume[useI18n().lang] ?? person.resume.en;
   const lockable = !touch && 'exitPointerLock' in document;
   const world = game ? GAME_WORLD : DEMO_WORLD;
   const { W, H, walkable: WALKABLE, isFloor } = world;
@@ -3454,7 +3457,7 @@ const Cub3DWorld = ({
           onResume={resume}
           onRestart={() => onRestart(true)}
           onMenu={() => onRestart(false)}
-          resumeHref={person.resume}
+          resumeHref={resumePdf}
           settings={settings}
         />
       )}
@@ -3474,7 +3477,11 @@ const Cub3DWorld = ({
           dark={game}
           title={panelTitle(t, openPanel, game)}
           kicker={dossierKicker(t, openPanel, game)}
-          detail={openPanel === HUB.id ? hubDetail(t, sectionList, t(keysKey)) : details[openPanel]}
+          detail={
+            openPanel === HUB.id
+              ? hubDetail(t, sectionList, t(keysKey), resumePdf)
+              : details[openPanel]
+          }
           onClose={closePanel}
           // Game Mode's dossiers are terminals: typed out (with a quiet tick when sound is on), a
           // scan-line overlay, and a Close terminal button
@@ -3519,7 +3526,7 @@ const Cub3DWorld = ({
           }
           grade={complete.grade}
           best={complete.best && { ...complete.best, timeText: minutes(complete.best.time) }}
-          resume={person.resume}
+          resume={resumePdf}
           github={person.github}
           // The Contact dossier, read as at its wall: Contact is ticked off
           onContact={contactMe}
