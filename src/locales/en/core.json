@@ -39,10 +39,12 @@
   },
   "resume": {
     "label": "Download resume",
-    "meta": "PDF · {size} KB",
-    "other": "FR",
-    "otherName": "French version",
-    "otherMeta": "French version, PDF · {size} KB"
+    "short": "Resume · PDF",
+    "langs": {
+      "en": "English",
+      "fr": "Français"
+    },
+    "linkMeta": ", resume PDF, {size} KB"
   },
   "eyebrows": {
     "about": "Profile",
@@ -68,7 +70,7 @@
     "lead": "Where I build backends and the infrastructure they run on.",
     "items": {
       "legaliox": {
-        "title": "Lead Backend Engineer & DevOps Infrastructure Lead",
+        "title": "Project Manager & Backend / DevOps Engineer",
         "date": "2025 – Present",
         "points": [
           "Lead the backend of Legaliox, a multi-tenant legal SaaS platform.",
