@@ -22,8 +22,8 @@ to Kubernetes, GitOps and observability. Looking for a work-study contract in ba
 \Entry{Legaliox --- Regulatory Compliance SaaS Platform}{2025 --- present}
   {Project Manager \& Backend / DevOps Engineer\dotsep Team of 6 (freelance)}{Morocco}
 \begin{itemize}
-  \item Lead the 6-person team (product scoping, work breakdown, coordination) while developing
-    the backend.
+  \item Leading the 6-person team (product scoping, work breakdown, coordination) while developing
+    the backend of a platform running in production.
   \item Designed the \textbf{multi-tenant architecture with PostgreSQL schema isolation}
     (\texttt{django-tenants}) and REST APIs in Django 5 / Django Ninja / Pydantic v2, layered as
     routes--schemas--services.
@@ -32,7 +32,7 @@ to Kubernetes, GitOps and observability. Looking for a work-study contract in ba
   \item Secured the platform with JWT, 2FA, RBAC and object-level permissions; audited the whole
     authorization layer and fixed its \textit{fail-open} decorators.
   \item Migrated the infrastructure from Docker Compose to a \textbf{k3s} cluster deployed by
-    \textbf{GitOps with ArgoCD}, with structured JSON logs feeding \textbf{Loki / Grafana}, GitHub
+    \textbf{GitOps with Argo CD}, with structured JSON logs feeding \textbf{Loki / Grafana}, GitHub
     Actions CI and a pytest suite.
 \end{itemize}
 
@@ -46,7 +46,7 @@ to Kubernetes, GitOps and observability. Looking for a work-study contract in ba
 \Entry{Infinitive Byte}{Feb 2025 --- Apr 2025}{Software Engineering Intern}{Tétouan, Morocco}
 \begin{itemize}
   \item Built a real-time data aggregation system (Python, Redis) and a Django admin dashboard that
-    \textbf{cut query times by 65~\%}.
+    \textbf{cut query times by 65\%}.
   \item Automated deployments with GitHub Actions and set up Grafana / Prometheus monitoring.
 \end{itemize}
 
@@ -54,7 +54,7 @@ to Kubernetes, GitOps and observability. Looking for a work-study contract in ba
 \begin{Skills}
   Programming   & Python, C/C++, JavaScript, Bash, SQL \\
   Backend       & Django, Django Ninja, Pydantic, FastAPI, Celery, REST APIs\dotsep PostgreSQL, Redis, MariaDB \\
-  DevOps        & Docker, Kubernetes (k3s, k3d), ArgoCD, Terraform, Ansible, Vagrant, GitHub Actions, NGINX, AWS \\
+  DevOps        & Docker, Kubernetes (k3s, k3d), Argo CD / GitOps, Terraform, Ansible, Vagrant, GitHub Actions, NGINX, Gunicorn, AWS, DigitalOcean \\
   Observability & Grafana, Loki, Promtail / Alloy, Prometheus, structured JSON logging \\
   Quality       & pytest, factory-boy, coverage, Black, flake8, Git, GDB \\
   Languages     & Arabic (native)\dotsep French (fluent)\dotsep English (professional) \\
@@ -62,12 +62,12 @@ to Kubernetes, GitOps and observability. Looking for a work-study contract in ba
 
 \Section{Projects}
 \begin{itemize}
-  \item \textbf{Inception-of-Things} --- Kubernetes from the ground up: \textbf{K3s} on Vagrant VMs,
+  \item \textbf{Inception-of-Things} --- Kubernetes from the ground up: multi-node \textbf{K3s} on Vagrant VMs,
     Traefik host-based routing, then K3d with \textbf{Argo CD} deploying from Git (self-hosted Gitea).
   \item \textbf{Cloud-1} --- WordPress / MariaDB on \textbf{AWS}, provisioned with Terraform and
     configured with Ansible.
   \item \textbf{BADASS} --- data-center network: \textbf{VXLAN} overlays, \textbf{BGP EVPN} control plane, FRRouting.
-  \item \textbf{Transcendence} --- containerized Django/JS app: real-time multiplayer game (WebSockets), chat.
+  \item \textbf{Transcendence} --- containerized full-stack Django/JS app: real-time multiplayer game (WebSockets), tournaments, chat.
   \item \textbf{This portfolio} --- React / Three.js; CI gated on dependency audit, lint and Lighthouse,
     a GitHub Actions status monitor every 30 min with Grafana metrics, a serverless contact API.
   \item \textbf{Cub3D} --- real-time raycasting 3D engine in C (textures, map parsing, Valgrind-clean).

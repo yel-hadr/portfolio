@@ -25,7 +25,7 @@ applicative à Kubernetes, GitOps et l'observabilité. Je recherche une alternan
   {Chef de projet \& Ingénieur Backend / DevOps\dotsep Équipe de 6 (freelance)}{Maroc}
 \begin{itemize}
   \item Pilotage de l'équipe de 6 (cadrage produit, découpage des lots, coordination) en parallèle
-    du développement du backend.
+    du développement du backend d'une plateforme en production.
   \item Conception de l'\textbf{architecture multi-tenant à isolation par schéma PostgreSQL}
     (\texttt{django-tenants}) et des APIs REST Django 5 / Django Ninja / Pydantic v2, structurées en
     couches routes--schémas--services.
@@ -35,7 +35,7 @@ applicative à Kubernetes, GitOps et l'observabilité. Je recherche une alternan
   \item Sécurisation de la plateforme : JWT, 2FA, RBAC et permissions au niveau objet ; audit complet
     de la couche d'autorisation et correction des décorateurs en \textit{fail-open}.
   \item Migration de l'infrastructure de Docker Compose vers un cluster \textbf{k3s} déployé en
-    \textbf{GitOps avec ArgoCD}, logs JSON structurés alimentant \textbf{Loki / Grafana}, CI GitHub
+    \textbf{GitOps avec Argo CD}, logs JSON structurés alimentant \textbf{Loki / Grafana}, CI GitHub
     Actions et suite de tests pytest.
 \end{itemize}
 
@@ -60,7 +60,7 @@ applicative à Kubernetes, GitOps et l'observabilité. Je recherche une alternan
 \begin{Skills}
   Langages      & Python, C/C++, JavaScript, Bash, SQL \\
   Backend       & Django, Django Ninja, Pydantic, FastAPI, Celery, API REST\dotsep PostgreSQL, Redis, MariaDB \\
-  DevOps        & Docker, Kubernetes (k3s, k3d), ArgoCD, Terraform, Ansible, Vagrant, GitHub Actions, NGINX, AWS \\
+  DevOps        & Docker, Kubernetes (k3s, k3d), Argo CD / GitOps, Terraform, Ansible, Vagrant, GitHub Actions, NGINX, Gunicorn, AWS, DigitalOcean \\
   Observabilité & Grafana, Loki, Promtail / Alloy, Prometheus, logs JSON structurés \\
   Qualité       & pytest, factory-boy, coverage, Black, flake8, Git, GDB \\
   Langues       & Arabe (natif)\dotsep Français (courant)\dotsep Anglais (professionnel) \\
@@ -68,15 +68,15 @@ applicative à Kubernetes, GitOps et l'observabilité. Je recherche une alternan
 
 \Section{Projets}
 \begin{itemize}
-  \item \textbf{Inception-of-Things} --- Kubernetes de zéro : \textbf{K3s} sur des VM Vagrant, routage
+  \item \textbf{Inception-of-Things} --- Kubernetes de zéro : \textbf{K3s} multi-n\oe{}uds sur des VM Vagrant, routage
     par hôte avec Traefik, puis K3d avec \textbf{Argo CD} déployant depuis Git (Gitea auto-hébergé).
   \item \textbf{Cloud-1} --- WordPress / MariaDB sur \textbf{AWS}, provisionné avec Terraform et
     configuré avec Ansible.
   \item \textbf{BADASS} --- réseau de data center : overlays \textbf{VXLAN}, plan de contrôle \textbf{BGP EVPN}, FRRouting.
-  \item \textbf{Transcendence} --- application Django/JS conteneurisée : jeu multijoueur temps réel, chat.
+  \item \textbf{Transcendence} --- application full-stack Django/JS conteneurisée : jeu multijoueur temps réel (WebSockets), tournois, chat.
   \item \textbf{Ce portfolio} --- React / Three.js ; CI bloquante (audit, lint, Lighthouse), monitoring
     dans GitHub Actions toutes les 30 min avec métriques Grafana, API de contact serverless.
-  \item \textbf{Cub3D} --- moteur 3D par raycasting en C (textures, parsing, mémoire validée Valgrind).
+  \item \textbf{Cub3D} --- moteur 3D temps réel par raycasting en C (textures, parsing de cartes, mémoire validée Valgrind).
 \end{itemize}
 
 \Section{Formation}

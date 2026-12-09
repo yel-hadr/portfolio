@@ -27,7 +27,7 @@ const ResumeLink = ({ className = '' }) => {
   const { t, lang } = useI18n();
   const [first, second] = ORDER[lang] ?? ORDER.en;
   const link = (code, suggested) => (
-    <a
+    <m.a
       key={code}
       href={person.resume[code]}
       download={resumeFile[code]}
@@ -35,6 +35,8 @@ const ResumeLink = ({ className = '' }) => {
       hrefLang={code}
       onClick={() => track('resume-download', { lang: code })}
       className={`${PART} flex-1 ${suggested ? 'bg-surface-raised' : 'hover:bg-surface-raised'}`}
+      whileTap={pressable.whileTap}
+      transition={pressable.transition}
     >
       {suggested && <CheckIcon aria-hidden='true' className='-ml-1 h-4 w-4 text-primary-400' />}
       {/* The language's own name in its own language; the rest is read in the page's */}
@@ -42,14 +44,18 @@ const ResumeLink = ({ className = '' }) => {
         {t(`resume.langs.${code}`)}
       </span>
       <span className='sr-only'>{t('resume.linkMeta', { size: SIZE[code] })}</span>
-    </a>
+    </m.a>
   );
+  // A span, since the Hero's Magnetic wraps it in one. The bar lifts on hover; the press is on each
+  // link, since framer's whileTap gives an element that cannot take focus a tabindex, and the
+  // group would become an empty Tab stop
   return (
-    <m.div
+    <m.span
       role='group'
       aria-label={t('resume.label')}
       className={`inline-flex items-stretch rounded-xl border border-line-strong bg-glass backdrop-blur-md transition-colors duration-150 hover:border-foreground-muted ${className}`}
-      {...pressable}
+      whileHover={pressable.whileHover}
+      transition={pressable.transition}
     >
       {/* The group's name says it; below xs only the icon shows, so the bar fits a 320 px phone */}
       <span
@@ -71,7 +77,7 @@ const ResumeLink = ({ className = '' }) => {
       </span>
       {link(first, true)}
       {link(second, false)}
-    </m.div>
+    </m.span>
   );
 };
 
