@@ -39,10 +39,12 @@
   },
   "resume": {
     "label": "Télécharger mon CV",
-    "meta": "PDF · {size} Ko",
-    "other": "EN",
-    "otherName": "Version anglaise",
-    "otherMeta": "version anglaise, PDF · {size} Ko"
+    "short": "CV · PDF",
+    "langs": {
+      "en": "English",
+      "fr": "Français"
+    },
+    "linkMeta": ", CV en PDF, {size} Ko"
   },
   "eyebrows": {
     "about": "Profil",

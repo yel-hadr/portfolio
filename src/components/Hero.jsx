@@ -129,15 +129,15 @@ const Hero = ({ onEnterGame }) => {
           </m.p>
 
           {/* Two buttons, the projects first, and a plain link to get in touch beside them, or under
-              them where the column is too narrow. The pair never splits: stacked at one width on a
-              phone, side by side from sm. Game Mode is a small dashed chip under them, a side door
+              them where the column is too narrow. The pair never splits: stacked at one width, side by
+              side from xl. Game Mode is a small dashed chip under them, a side door
               rather than a fourth call to action */}
           <m.div variants={reveal()} className='mt-10 short:mt-5'>
             <div className='flex flex-wrap items-center gap-x-6 gap-y-3'>
-              {/* Side by side only where the column has room for both on one line each: from sm
-                  in the one-column layout, and from xl in the two-column one (between md and xl
-                  the résumé's size wrapped and both buttons grew to 67 px) */}
-              <div className='grid w-full gap-3 sm:flex sm:w-auto sm:gap-4 md:grid md:w-full md:gap-3 xl:flex xl:w-auto xl:gap-4'>
+              {/* Side by side only where the column has room for both on one line each: from xl
+                  (the résumé bar names both languages; below xl, beside the projects button, the
+                  pair wrapped and both buttons grew to 68 px) */}
+              <div className='grid w-full gap-3 xl:flex xl:w-auto xl:gap-4'>
                 <Magnetic>
                   <m.a
                     href='#works'
@@ -148,9 +148,7 @@ const Hero = ({ onEnterGame }) => {
                   </m.a>
                 </Magnetic>
                 <Magnetic>
-                  {/* Where the size would wrap under the label (below xs, and from sm to md,
-                      where the pair sits side by side in one column), it is read, not shown */}
-                  <ResumeLink metaClassName='sr-only xs:not-sr-only sm:sr-only md:not-sr-only' />
+                  <ResumeLink />
                 </Magnetic>
               </div>
               <a

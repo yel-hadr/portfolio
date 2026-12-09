@@ -39,10 +39,12 @@
   },
   "resume": {
     "label": "Download resume",
-    "meta": "PDF · {size} KB",
-    "other": "FR",
-    "otherName": "French version",
-    "otherMeta": "French version, PDF · {size} KB"
+    "short": "Resume · PDF",
+    "langs": {
+      "en": "English",
+      "fr": "Français"
+    },
+    "linkMeta": ", resume PDF, {size} KB"
   },
   "eyebrows": {
     "about": "Profile",
