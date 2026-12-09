@@ -36,14 +36,16 @@
 \newcommand{\dotsep}{\enspace\textbullet\enspace}
 \newcommand{\contactsep}{\enspace{\color{faint}\textbf{|}}\enspace}
 
-% #1: the subtitle under the name
-\newcommand{\Header}[1]{%
+% #1: the subtitle under the name, #2: what the owner is looking for (a line in the accent color)
+\newcommand{\Header}[2]{%
   % \centering, not the center environment: its list spacing would push the page down
   {\centering
     {\fontsize{24.8}{28}\selectfont\bfseries\color{accent}Youssef El Hadraoui}\par
     \vspace{4pt}
     {\sffamily\fontsize{8.25}{10}\selectfont\color{muted}#1}\par
-    \vspace{9pt}
+    \vspace{3pt}
+    {\sffamily\bfseries\fontsize{8.25}{10}\selectfont\color{accent}#2}\par
+    \vspace{8pt}
     {\footnotesize\color{muted}%
       \href{tel:+33752946508}{+33 7 52 94 65 08}\contactsep
       \href{mailto:youssefelhadraoui99@gmail.com}{youssefelhadraoui99@gmail.com}\contactsep
