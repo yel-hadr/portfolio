@@ -22,18 +22,17 @@ to Kubernetes, GitOps and observability. Looking for a work-study contract in ba
 \Entry{Legaliox --- Regulatory Compliance SaaS Platform}{2025 --- present}
   {Project Manager \& Backend / DevOps Engineer\dotsep Team of 6 (freelance)}{Morocco}
 \begin{itemize}
-  \item Leading the 6-person team (product scoping, work breakdown, coordination) while developing
-    the backend of a platform running in production.
+  \item Leading the 6-person team (scoping, work breakdown, coordination) while building the backend.
   \item Designed the \textbf{multi-tenant architecture with PostgreSQL schema isolation}
-    (\texttt{django-tenants}) and REST APIs in Django 5 / Django Ninja / Pydantic v2, layered as
-    routes--schemas--services.
-  \item Built the domain modules (regulatory watch, compliance evaluations, risk scoring, audits,
+    (\texttt{django-tenants}) and \textbf{200+ REST endpoints} in Django 5 / Django Ninja / Pydantic v2,
+    layered as routes--schemas--services.
+  \item Built the \textbf{10 domain modules} (regulatory watch, compliance evaluations, risk scoring, audits,
     rule-engine-driven notifications) with asynchronous processing on \textbf{Celery + Redis}.
-  \item Secured the platform with JWT, 2FA, RBAC and object-level permissions; audited the whole
+  \item Secured the platform with JWT, 2FA, RBAC and object-level permissions; audited the
     authorization layer and fixed its \textit{fail-open} decorators.
-  \item Migrated the infrastructure from Docker Compose to a \textbf{k3s} cluster deployed by
-    \textbf{GitOps with Argo CD}, with structured JSON logs feeding \textbf{Loki / Grafana}, GitHub
-    Actions CI and a pytest suite.
+  \item Built a pytest suite of \textbf{15,000+ tests at 85\% coverage}, run in GitHub Actions CI.
+  \item Migrated the production platform from Docker Compose to \textbf{k3s} with \textbf{GitOps (Argo CD)}: Django API, Celery
+    workers, Redis, PostgreSQL, frontend behind an NGINX CDN, \textbf{Prometheus / Loki / Grafana}.
 \end{itemize}
 
 \Entry{WePartner}{May 2025 --- Nov 2025}{Software Engineering Intern}{Morocco}
@@ -62,8 +61,8 @@ to Kubernetes, GitOps and observability. Looking for a work-study contract in ba
 
 \Section{Projects}
 \begin{itemize}
-  \item \textbf{Inception-of-Things} --- Kubernetes from the ground up: multi-node \textbf{K3s} on Vagrant VMs,
-    Traefik host-based routing, then K3d with \textbf{Argo CD} deploying from Git (self-hosted Gitea).
+  \item \textbf{Inception-of-Things} --- multi-node \textbf{K3s} on Vagrant, Traefik routing, then K3d with
+    \textbf{Argo CD} deploying from a self-hosted Gitea.
   \item \textbf{Cloud-1} --- WordPress / MariaDB on \textbf{AWS}, provisioned with Terraform and
     configured with Ansible.
   \item \textbf{BADASS} --- data-center network: \textbf{VXLAN} overlays, \textbf{BGP EVPN} control plane, FRRouting.

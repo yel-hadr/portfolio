@@ -24,19 +24,19 @@ applicative à Kubernetes, GitOps et l'observabilité. Je recherche une alternan
 \Entry{Legaliox --- Plateforme SaaS de conformité réglementaire}{2025 --- présent}
   {Chef de projet \& Ingénieur Backend / DevOps\dotsep Équipe de 6 (freelance)}{Maroc}
 \begin{itemize}
-  \item Pilotage de l'équipe de 6 (cadrage produit, découpage des lots, coordination) en parallèle
-    du développement du backend d'une plateforme en production.
+  \item Pilotage de l'équipe de 6 (cadrage, découpage des lots, coordination) et développement du backend.
   \item Conception de l'\textbf{architecture multi-tenant à isolation par schéma PostgreSQL}
-    (\texttt{django-tenants}) et des APIs REST Django 5 / Django Ninja / Pydantic v2, structurées en
-    couches routes--schémas--services.
-  \item Développement des modules métier (veille réglementaire, évaluations de conformité, scoring
+    (\texttt{django-tenants}) et de \textbf{200+ endpoints REST} Django 5 / Django Ninja / Pydantic v2,
+    structurés en couches routes--schémas--services.
+  \item Développement des \textbf{10 modules métier} (veille réglementaire, évaluations de conformité, scoring
     de risques, audits, notifications pilotées par un moteur de règles) avec traitements asynchrones
     via \textbf{Celery + Redis}.
-  \item Sécurisation de la plateforme : JWT, 2FA, RBAC et permissions au niveau objet ; audit complet
-    de la couche d'autorisation et correction des décorateurs en \textit{fail-open}.
-  \item Migration de l'infrastructure de Docker Compose vers un cluster \textbf{k3s} déployé en
-    \textbf{GitOps avec Argo CD}, logs JSON structurés alimentant \textbf{Loki / Grafana}, CI GitHub
-    Actions et suite de tests pytest.
+  \item Sécurisation de la plateforme : JWT, 2FA, RBAC et permissions au niveau objet ; audit de la
+    couche d'autorisation et correction des décorateurs en \textit{fail-open}.
+  \item Suite pytest de \textbf{plus de 15\,000 tests, couverture de 85~\%}, exécutée dans la CI
+    GitHub Actions.
+  \item Migration de la plateforme en production de Docker Compose vers \textbf{k3s} en \textbf{GitOps (Argo CD)} : API Django, workers
+    Celery, Redis, PostgreSQL, frontend derrière un CDN NGINX, \textbf{Prometheus / Loki / Grafana}.
 \end{itemize}
 
 \Entry{WePartner}{Mai 2025 --- Nov 2025}{Stagiaire Ingénieur Logiciel}{Maroc}
@@ -68,8 +68,8 @@ applicative à Kubernetes, GitOps et l'observabilité. Je recherche une alternan
 
 \Section{Projets}
 \begin{itemize}
-  \item \textbf{Inception-of-Things} --- Kubernetes de zéro : \textbf{K3s} multi-n\oe{}uds sur des VM Vagrant, routage
-    par hôte avec Traefik, puis K3d avec \textbf{Argo CD} déployant depuis Git (Gitea auto-hébergé).
+  \item \textbf{Inception-of-Things} --- \textbf{K3s} multi-n\oe{}uds sur Vagrant, routage Traefik, puis K3d
+    avec \textbf{Argo CD} déployant depuis un Gitea auto-hébergé.
   \item \textbf{Cloud-1} --- WordPress / MariaDB sur \textbf{AWS}, provisionné avec Terraform et
     configuré avec Ansible.
   \item \textbf{BADASS} --- réseau de data center : overlays \textbf{VXLAN}, plan de contrôle \textbf{BGP EVPN}, FRRouting.
