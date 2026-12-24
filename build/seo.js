@@ -23,8 +23,8 @@ export const OG_IMAGE = {
   width: 1200,
   height: 630,
   alt: {
-    en: 'Youssef El Hadraoui, Software Engineer in cloud infrastructure and DevOps: his portrait and yel-hadr.github.io',
-    fr: 'Youssef El Hadraoui, ingénieur logiciel en infrastructure cloud et DevOps : son portrait et yel-hadr.github.io',
+    en: 'Youssef El Hadraoui, Backend / DevOps Developer, student at 42 Paris: his portrait and yel-hadr.github.io',
+    fr: 'Youssef El Hadraoui, développeur Backend / DevOps, étudiant à 42 Paris : son portrait et yel-hadr.github.io',
   },
 };
 // src/assets/profile-640.webp is content-hashed by Vite; the plugin also writes it here so the
@@ -275,18 +275,17 @@ const homeJsonLd = async (root, { title, description }) => {
           '@id': PERSON_ID,
           name,
           ...(person.alias ? { alternateName: person.alias } : {}),
-          jobTitle: core.person.title,
-          description: core.person.summary,
+          // The role alone, without "| Student at 42 Paris"
+          jobTitle: core.person.title.split(' | ')[0],
+          description,
           url: `${SITE_URL}/`,
           image: absoluteUrl(PROFILE_IMAGE.path),
           ...(person.email ? { email: `mailto:${person.email}` } : {}),
           sameAs: [person.github, person.linkedin].filter(Boolean),
-          // Education section (education.items): 42 Paris, after starting the curriculum at 1337
-          // (UM6P), both schools of the 42 Network
-          alumniOf: [
-            { '@type': 'EducationalOrganization', name: '42 Paris' },
-            { '@type': 'EducationalOrganization', name: '1337 Coding School (UM6P)' },
-          ],
+          // Education section (education.items): a student at 42 Paris, after starting the
+          // curriculum at 1337 (UM6P), both schools of the 42 Network
+          affiliation: { '@type': 'EducationalOrganization', name: '42 Paris' },
+          alumniOf: { '@type': 'EducationalOrganization', name: '1337 Coding School (UM6P)' },
           // Tech stack and the "What I do" areas of the About section
           knowsAbout: [...technologies, ...Object.values(core.about.services)],
           // Experience section: the current role

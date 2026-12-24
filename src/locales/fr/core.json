@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Youssef El Hadraoui | Portfolio",
-    "description": "Youssef El Hadraoui (Jebril), ingénieur logiciel en infrastructure cloud et DevOps : expérience, projets, formation et contact."
+    "description": "Youssef El Hadraoui (Jebril), développeur backend et DevOps, étudiant à 42 Paris, recherche un stage ou une alternance : expérience, projets et CV."
   },
   "skipLink": "Aller au contenu",
   "nav": {
@@ -29,8 +29,9 @@
     "menu": "Menu"
   },
   "person": {
-    "title": "Ingénieur logiciel | Infrastructure cloud & DevOps",
-    "summary": "Ingénieur logiciel spécialisé dans l’architecture backend multi-tenant, l’infrastructure cloud et l’automatisation DevOps. Expérience confirmée dans la conception de backends SaaS multi-tenant, la mise en place de pipelines de livraison GitOps et la gestion d’environnements conteneurisés. Passionné par l’automatisation de la configuration des serveurs, l’observabilité et l’intégration d’assistants de code IA dans les workflows de développement modernes."
+    "title": "Développeur Backend / DevOps | Étudiant à 42 Paris",
+    "seeking": "Stage ou alternance : disponible dès maintenant",
+    "summary": "Je développe et j’exploite le backend d’une plateforme SaaS multi-tenant en production : Django, PostgreSQL, Kubernetes, observabilité. Étudiant à 42 Paris, je recherche un stage ou une alternance dans une équipe backend ou DevOps. Disponible dès maintenant, durée flexible."
   },
   "hero": {
     "seeProjects": "Voir mes projets",
@@ -70,24 +71,25 @@
     "lead": "Là où je construis des backends et l’infrastructure qui les fait tourner.",
     "items": {
       "legaliox": {
-        "title": "Chef de projet & ingénieur Backend / DevOps",
-        "date": "2025 – aujourd’hui",
+        "title": "Développeur Backend / DevOps et chef de projet",
+        "date": "2025 – aujourd’hui · Freelance, Maroc",
         "points": [
-          "Je dirige le backend de Legaliox, une plateforme SaaS juridique multi-tenant.",
-          "Je conçois et développe l’API et sa logique métier pour chaque tenant.",
-          "Je gère l’infrastructure DevOps sur laquelle la plateforme est construite, livrée et hébergée."
+          "Développeur principal du backend (plus de 90 % des commits) de Legaliox, une plateforme SaaS de conformité réglementaire ; pilotage de l’équipe de 6.",
+          "API REST de plus de 900 endpoints, dont environ 600 développés personnellement (Django 6, Django Ninja, Pydantic v2), sur une architecture multi-tenant : un schéma PostgreSQL par client.",
+          "Migration de la production de Docker Compose vers Kubernetes (k3s) ; plus de 400 déploiements GitOps avec Argo CD, supervision avec Prometheus, Loki et Grafana.",
+          "Plus de 19 000 tests pytest, 92 % de couverture de lignes ; CI passée de 90 à environ 35 min avec 3 fois plus de tests."
         ]
       },
       "wepartner": {
-        "title": "Stagiaire ingénieur logiciel",
+        "title": "Stagiaire en développement logiciel",
         "date": "mai 2025 – nov. 2025",
         "points": [
-          "Accompagnement à la digitalisation du système d’information de la Direction des Affaires Rurales (ministère de l’Intérieur) : analyse de l’existant et conception des processus cibles.",
+          "Accompagnement à la digitalisation du système d’information de la Direction des Affaires Rurales (ministère de l’Intérieur, Maroc) : analyse de l’existant et conception des processus cibles.",
           "Diagnostic technique et développement de la V2 de Wefree, plateforme communautaire dédiée aux freelances."
         ]
       },
       "infinitivebyte": {
-        "title": "Stagiaire ingénieur logiciel",
+        "title": "Stagiaire en développement logiciel",
         "date": "févr. 2025 – avr. 2025",
         "points": [
           "Système d’agrégation de données en temps réel (Python, Redis) et dashboard d’administration Django réduisant de 65 % les temps de requête.",
@@ -175,7 +177,7 @@
     "items": {
       "school42": {
         "school": "42 Paris (réseau 42)",
-        "degree": "RNCP niveau 7, génie logiciel",
+        "degree": "Titre RNCP niveau 7 (Bac+5), en préparation",
         "date": "2022 – 2027 (prévu)",
         "points": [
           "Cursus entre pairs, par projets : C et C++, processus et signaux UNIX, réseau, graphisme et conteneurs avec Docker.",
@@ -186,7 +188,7 @@
   },
   "contact": {
     "title": "Me contacter.",
-    "lead": "Une question ou une opportunité ? Envoyez-moi un message.",
+    "lead": "Un stage, une alternance ou une question ? Envoyez-moi un message.",
     "emailLead": "Vous préférez l’e-mail ?",
     "required": "Tous les champs sont obligatoires.",
     "name": "Nom",

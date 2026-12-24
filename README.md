@@ -1,6 +1,6 @@
 # Youssef El Hadraoui — Portfolio
 
-Personal portfolio of Youssef El Hadraoui (Jebril), Software Engineer in cloud infrastructure and DevOps.
+Personal portfolio of Youssef El Hadraoui (Jebril), Backend / DevOps developer and student at 42 Paris.
 
 **Live site:** https://yel-hadr.github.io/
 **Resume (PDF):** [English](https://yel-hadr.github.io/Youssef_Elhadraoui_Resume_EN.pdf) or [French](https://yel-hadr.github.io/Youssef_Elhadraoui_CV_FR.pdf). The site also has a "Download resume" button in the Hero and About sections that offers both.

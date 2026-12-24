@@ -90,7 +90,7 @@
   },
   "whoami": {
     "name": "{name}, aka {alias}",
-    "oneLiner": "Software engineer focused on backend and infrastructure (42 Paris, 42 Network)."
+    "oneLiner": "Looking for an internship or an apprenticeship in a backend or DevOps team, available now."
   },
   "about": {
     "title": "About",
@@ -120,7 +120,11 @@
       },
       {
         "label": "DevOps & cloud",
-        "items": "Docker, Kubernetes (K3s), Argo CD / GitOps, GitHub Actions, Nginx, Gunicorn, Linux · AWS, DigitalOcean, Terraform, Ansible"
+        "items": "Docker, Kubernetes (K3s, K3d), Helm, Argo CD / GitOps, GitHub Actions, Nginx, Gunicorn, Linux · AWS, DigitalOcean, Terraform, Ansible"
+      },
+      {
+        "label": "Networking",
+        "items": "VXLAN, BGP EVPN"
       },
       {
         "label": "Observability",
