@@ -12,12 +12,13 @@
 \begin{document}
 \selectlanguage{french}
 
-\Header{Stage ou alternance\dotsep Développeur Backend / DevOps}
-  {Étudiant à 42 Paris (Bac+5 en préparation)\dotsep Paris, France\dotsep Disponible immédiatement}
+\Header{\ForContract{Stage ou alternance}{Stage}{Alternance}\dotsep Développeur Backend / DevOps}
+  {Étudiant à 42 Paris (Bac+5 en préparation)\dotsep Paris\dotsep Disponible dès maintenant, durée flexible}
 
 \Section{Profil}
 Je développe et j'exploite le backend d'une plateforme SaaS multi-tenant en production : Django, PostgreSQL,
-Kubernetes, observabilité. Je recherche un stage ou une alternance dans une équipe backend ou DevOps.
+Kubernetes, observabilité. Je recherche
+\ForContract{un stage ou une alternance}{un stage}{une alternance} dans une équipe backend ou DevOps.
 
 \Section{Formation}
 \Entry{42 Paris (réseau 42)}{Titre RNCP niveau 7 (Bac+5), en préparation}{2022 -- 2027 (prévu)}{Paris}
@@ -30,17 +31,18 @@ Kubernetes, observabilité. Je recherche un stage ou une alternance dans une éq
 \Entry{Développeur Backend / DevOps et chef de projet}
   {Legaliox, plateforme SaaS de conformité réglementaire}{2025 -- présent}{Freelance, Maroc}
 \begin{itemize}
-  \item Développement du backend et pilotage de l'équipe de 6 : cadrage, découpage des lots, coordination.
-  \item Développement de \textbf{10 modules métier} pour suivre les obligations réglementaires : veille,
-    évaluations de conformité, scoring de risques, audits, notifications pilotées par un moteur de règles ; tâches
-    asynchrones avec Celery et Redis.
-  \item Conception de l'\textbf{architecture multi-tenant} (un schéma PostgreSQL par client, django-tenants) et de
-    \textbf{plus de 200 endpoints REST} avec Django 5, Django Ninja et Pydantic v2.
-  \item Migration de la production (API, workers Celery, PostgreSQL, Redis, frontend) de Docker Compose vers
-    \textbf{Kubernetes (k3s) en GitOps (Argo CD)} ; supervision avec Prometheus, Loki et Grafana.
-  \item Sécurité : JWT, 2FA, RBAC, permissions au niveau objet ; audit de la couche d'autorisation et
-    correction de décorateurs de permission \textit{fail-open} (accès accordé en cas d'erreur).
-  \item Suite pytest de \textbf{plus de 15\,000 tests, couverture de 85~\%}, exécutée dans la CI GitHub Actions.
+  \item \textbf{Développeur principal du backend} (plus de 90~\% des commits) ; pilotage de l'équipe de 6
+    (cadrage, lots).
+  \item API REST de \textbf{plus de 900 endpoints}, dont environ 600 développés personnellement : veille
+    réglementaire, conformité, audits, actions, risques (Django 6, Django Ninja, Pydantic v2).
+  \item \textbf{Architecture multi-tenant} : un schéma PostgreSQL par client (django-tenants), alertes pilotées par
+    un moteur de règles, tâches asynchrones avec Celery et Redis.
+  \item Migration de la production de Docker Compose vers \textbf{Kubernetes (k3s)} : API, Celery, Redis, front-ends ;
+    \textbf{plus de 400 déploiements GitOps} (Argo CD), supervision avec Prometheus, Loki et Grafana.
+  \item Sécurité des accès : JWT, 2FA, RBAC, permissions au niveau objet ; accès refusé par défaut en
+    cas d'erreur.
+  \item \textbf{Plus de 19\,000 tests pytest, 92~\% de couverture de lignes} ; CI GitHub Actions passée de 90 à environ
+    35 min avec 3 fois plus de tests.
 \end{itemize}
 
 \Entry{Stagiaire en développement logiciel}{WePartner}{mai 2025 -- nov. 2025}{Maroc}

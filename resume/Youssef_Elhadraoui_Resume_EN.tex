@@ -11,13 +11,13 @@
 
 \begin{document}
 
-\Header{Internship or apprenticeship (alternance)\dotsep Backend / DevOps Developer}
-  {Student at 42 Paris (Master's level, in progress)\dotsep Paris, France\dotsep Available now}
+\Header{\ForContract{Internship or apprenticeship (alternance)}{Internship}{Apprenticeship (alternance)}\dotsep Backend / DevOps Developer}
+  {Student at 42 Paris (Master's level, in progress)\dotsep Paris\dotsep Available now, flexible length}
 
 \Section{Profile}
 I build and run the backend of a multi-tenant SaaS platform in production: Django, PostgreSQL, Kubernetes,
-observability. I am looking for an internship or
-an apprenticeship in a backend or DevOps team.
+observability. I am looking for
+\ForContract{an internship or an apprenticeship}{an internship}{an apprenticeship} in a backend or DevOps team.
 
 \Section{Education}
 \Entry{42 Paris (42 Network)}{RNCP level 7 qualification (Master's level), in progress}{2022 -- 2027 (expected)}{Paris}
@@ -30,16 +30,17 @@ an apprenticeship in a backend or DevOps team.
 \Entry{Backend / DevOps Developer and Project Manager}
   {Legaliox, regulatory compliance SaaS platform}{2025 -- present}{Freelance, Morocco}
 \begin{itemize}
-  \item Developed the backend and led the team of 6: scoping, work breakdown, coordination.
-  \item Developed \textbf{10 domain modules} to track regulatory obligations: regulatory watch, compliance
-    assessments, risk scoring, audits, rule-engine-driven notifications; background jobs with Celery and Redis.
-  \item Designed the \textbf{multi-tenant architecture} (one PostgreSQL schema per client, django-tenants) and
-    \textbf{200+ REST endpoints} with Django 5, Django Ninja and Pydantic v2.
-  \item Moved production (API, Celery workers, PostgreSQL, Redis, frontend) from Docker Compose to
-    \textbf{Kubernetes (k3s) with GitOps (Argo CD)}; monitoring with Prometheus, Loki and Grafana.
-  \item Security: JWT, 2FA, RBAC, object-level permissions; audited the authorisation layer and fixed
-    \textit{fail-open} permission decorators (access granted on error).
-  \item Built a pytest suite of \textbf{15,000+ tests with 85\% coverage}, run in GitHub Actions CI.
+  \item \textbf{Main backend developer} (over 90\% of commits); led the team of 6 (scoping, work breakdown).
+  \item REST API with \textbf{900+ endpoints}, about 600 of them my own work: regulatory watch, compliance, audits,
+    actions, risks (Django 6, Django Ninja, Pydantic v2).
+  \item \textbf{Multi-tenant architecture}: one PostgreSQL schema per client (django-tenants), alerts driven by a
+    rules engine, background jobs with Celery and Redis.
+  \item Moved production from Docker Compose to \textbf{Kubernetes (k3s)}: API, Celery, Redis, front ends;
+    \textbf{400+ GitOps deployments} (Argo CD), monitoring with Prometheus, Loki and Grafana.
+  \item Access security: JWT, 2FA, RBAC, object-level permissions; access denied by default on
+    error.
+  \item \textbf{19,000+ pytest tests, 92\% line coverage}; GitHub Actions CI cut from 90 to about 35 min with 3 times
+    as many tests.
 \end{itemize}
 
 \Entry{Software Engineering Intern}{WePartner}{May 2025 -- Nov 2025}{Morocco}
