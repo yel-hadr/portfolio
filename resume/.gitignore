@@ -3,3 +3,5 @@
 *.log
 *.out
 *.pdf
+# The stage and alternance versions, kept for the owner to send
+!pdf/*.pdf

@@ -12,79 +12,73 @@
 \begin{document}
 \selectlanguage{french}
 
-\Header{Ingénieur Backend \& DevOps\dotsep Python / Django / Kubernetes}
-  {Paris, France\dotsep Recherche une alternance\dotsep Disponible immédiatement}
+\Header{\ForContract{Stage ou alternance}{Stage}{Alternance}\dotsep Développeur Backend / DevOps}
+  {Étudiant à 42 Paris (Bac+5 en préparation)\dotsep Paris\dotsep Disponible dès maintenant, durée flexible}
 
 \Section{Profil}
-Ingénieur logiciel orienté backend et infrastructure, étudiant à 42 Paris (réseau 42). Je conçois
-des plateformes SaaS multi-tenant en Django/Python et les exploite de bout en bout, de l'architecture
-applicative à Kubernetes, GitOps et l'observabilité. Je recherche une alternance en backend ou DevOps.
+Je développe et j'exploite le backend d'une plateforme SaaS multi-tenant en production : Django, PostgreSQL,
+Kubernetes, observabilité. Je recherche
+\ForContract{un stage ou une alternance}{un stage}{une alternance} dans une équipe backend ou DevOps.
+
+\Section{Formation}
+\Entry{42 Paris (réseau 42)}{Titre RNCP niveau 7 (Bac+5), en préparation}{2022 -- 2027 (prévu)}{Paris}
+\begin{itemize}
+  \item Cursus 42 commencé à 1337 (UM6P, réseau 42) au Maroc, puis transfert à 42 Paris.
+  \item Coordination de 3 équipes projet agiles de 5 à 7 personnes.
+\end{itemize}
 
 \Section{Expérience professionnelle}
-\Entry{Legaliox --- Plateforme SaaS de conformité réglementaire}{2025 --- présent}
-  {Chef de projet \& Ingénieur Backend / DevOps\dotsep Équipe de 6 (freelance)}{Maroc}
+\Entry{Développeur Backend / DevOps et chef de projet}
+  {Legaliox, plateforme SaaS de conformité réglementaire}{2025 -- présent}{Freelance, Maroc}
 \begin{itemize}
-  \item Pilotage de l'équipe de 6 (cadrage, découpage des lots, coordination) et développement du backend.
-  \item Conception de l'\textbf{architecture multi-tenant à isolation par schéma PostgreSQL}
-    (\texttt{django-tenants}) et de \textbf{200+ endpoints REST} Django 5 / Django Ninja / Pydantic v2,
-    structurés en couches routes--schémas--services.
-  \item Développement des \textbf{10 modules métier} (veille réglementaire, évaluations de conformité, scoring
-    de risques, audits, notifications pilotées par un moteur de règles) avec traitements asynchrones
-    via \textbf{Celery + Redis}.
-  \item Sécurisation de la plateforme : JWT, 2FA, RBAC et permissions au niveau objet ; audit de la
-    couche d'autorisation et correction des décorateurs en \textit{fail-open}.
-  \item Suite pytest de \textbf{plus de 15\,000 tests, couverture de 85~\%}, exécutée dans la CI
-    GitHub Actions.
-  \item Migration de la plateforme en production de Docker Compose vers \textbf{k3s} en \textbf{GitOps (Argo CD)} : API Django, workers
-    Celery, Redis, PostgreSQL, frontend derrière un CDN NGINX, \textbf{Prometheus / Loki / Grafana}.
+  \item \textbf{Développeur principal du backend} (plus de 90~\% des commits) ; pilotage de l'équipe de 6
+    (cadrage, lots).
+  \item API REST de \textbf{plus de 900 endpoints}, dont environ 600 développés personnellement : veille
+    réglementaire, conformité, audits, actions, risques (Django 6, Django Ninja, Pydantic v2).
+  \item \textbf{Architecture multi-tenant} : un schéma PostgreSQL par client (django-tenants), alertes pilotées par
+    un moteur de règles, tâches asynchrones avec Celery et Redis.
+  \item Migration de la production de Docker Compose vers \textbf{Kubernetes (k3s)} : API, Celery, Redis, front-ends ;
+    \textbf{plus de 400 déploiements GitOps} (Argo CD), supervision avec Prometheus, Loki et Grafana.
+  \item Sécurité des accès : JWT, 2FA, RBAC, permissions au niveau objet ; accès refusé par défaut en
+    cas d'erreur.
+  \item \textbf{Plus de 19\,000 tests pytest, 92~\% de couverture de lignes} ; CI GitHub Actions passée de 90 à environ
+    35 min avec 3 fois plus de tests.
 \end{itemize}
 
-\Entry{WePartner}{Mai 2025 --- Nov 2025}{Stagiaire Ingénieur Logiciel}{Maroc}
+\Entry{Stagiaire en développement logiciel}{WePartner}{mai 2025 -- nov. 2025}{Maroc}
 \begin{itemize}
-  \item Accompagnement à la digitalisation du système d'information de la \textbf{Direction des
-    Affaires Rurales} (Ministère de l'Intérieur) : analyse de l'existant et conception des processus
-    cibles.
-  \item Diagnostic technique et développement de la \textbf{V2 de Wefree}, plateforme communautaire
-    dédiée aux freelances.
+  \item Diagnostic technique et développement de la V2 de Wefree, plateforme communautaire pour freelances.
+  \item Accompagnement à la digitalisation du système d'information de la Direction des Affaires Rurales
+    (ministère de l'Intérieur, Maroc) : analyse de l'existant et conception des processus cibles.
 \end{itemize}
 
-\Entry{Infinitive Byte}{Fév 2025 --- Avr 2025}{Stagiaire Ingénieur Logiciel}{Tétouan, Maroc}
+\Entry{Stagiaire en développement logiciel}{Infinitive Byte}{févr. 2025 -- avr. 2025}{Tétouan, Maroc}
 \begin{itemize}
-  \item Système d'agrégation de données temps réel (Python, Redis) et dashboard d'administration
-    Django \textbf{réduisant de 65~\% les temps de requête}.
-  \item Automatisation des déploiements via GitHub Actions et mise en place du monitoring
-    Grafana / Prometheus.
+  \item Agrégation de données en temps réel (Python, Redis) et tableau de bord d'administration Django ;
+    \textbf{temps de requête réduits de 65~\%}.
+  \item Déploiements automatisés avec GitHub Actions ; supervision avec Grafana et Prometheus.
+\end{itemize}
+
+\Section{Projets 42 (code sur GitHub) et articles}
+\begin{itemize}
+  \item \Project{https://github.com/yel-hadr/cloud-1_42}{Cloud-1} : WordPress / MariaDB déployés en une commande sur AWS ; Terraform (VPC, EC2), Ansible idempotent, secrets chiffrés (ansible-vault), certificat TLS renouvelé automatiquement.
+  \item \Project{https://github.com/yel-hadr/-Inception-of-Things}{Inception-of-Things} : cluster K3s à deux n\oe{}uds
+    (Vagrant), routage Traefik, puis K3d avec Argo CD déployant depuis un Gitea auto-hébergé.
+  \item \Project{https://github.com/yel-hadr/Bgp-At-Doors-of-Autonomous-Systems-}{BADASS} : réseau de data center ;
+    overlays VXLAN, plan de contrôle BGP EVPN, FRRouting.
+  \item \Project{https://github.com/yel-hadr/Transcendence}{Transcendence} : application Django/JS en conteneurs ; jeu multijoueur
+    (WebSockets), tournois, chat.
+  \item \Project{https://yel-hadr.github.io/fr/blog/}{Articles techniques} : django-tenants et PgBouncer, Argo CD,
+    Loki, Terraform, VXLAN (yel-hadr.github.io/fr/blog).
 \end{itemize}
 
 \Section{Compétences techniques}
-\begin{Skills}
-  Langages      & Python, C/C++, JavaScript, Bash, SQL \\
-  Backend       & Django, Django Ninja, Pydantic, FastAPI, Celery, API REST\dotsep PostgreSQL, Redis, MariaDB \\
-  DevOps        & Docker, Kubernetes (k3s, k3d), Argo CD / GitOps, Terraform, Ansible, Vagrant, GitHub Actions, NGINX, Gunicorn, AWS, DigitalOcean \\
-  Observabilité & Grafana, Loki, Promtail / Alloy, Prometheus, logs JSON structurés \\
-  Qualité       & pytest, factory-boy, coverage, Black, flake8, Git, GDB \\
-  Langues       & Arabe (natif)\dotsep Français (courant)\dotsep Anglais (professionnel) \\
-\end{Skills}
+\Skill{Langages}{Python, SQL, Bash, JavaScript, C/C++}
+\Skill{Backend}{Django, Django Ninja, FastAPI, Pydantic, Celery, API REST, PostgreSQL, Redis, MariaDB, pytest}
+\Skill{DevOps}{Linux, Git, Docker, Kubernetes (k3s, k3d), Helm, Argo CD (GitOps), CI/CD GitHub Actions, Terraform, Ansible, AWS, DigitalOcean, NGINX}
+\Skill{Réseau et observabilité}{VXLAN, BGP EVPN ; Prometheus, Grafana, Loki, Alloy}
 
-\Section{Projets}
-\begin{itemize}
-  \item \textbf{Inception-of-Things} --- \textbf{K3s} multi-n\oe{}uds sur Vagrant, routage Traefik, puis K3d
-    avec \textbf{Argo CD} déployant depuis un Gitea auto-hébergé.
-  \item \textbf{Cloud-1} --- WordPress / MariaDB sur \textbf{AWS}, provisionné avec Terraform et
-    configuré avec Ansible.
-  \item \textbf{BADASS} --- réseau de data center : overlays \textbf{VXLAN}, plan de contrôle \textbf{BGP EVPN}, FRRouting.
-  \item \textbf{Transcendence} --- application full-stack Django/JS conteneurisée : jeu multijoueur temps réel (WebSockets), tournois, chat.
-  \item \textbf{Ce portfolio} --- React / Three.js ; CI bloquante (audit, lint, Lighthouse), monitoring
-    dans GitHub Actions toutes les 30 min avec métriques Grafana, API de contact serverless.
-  \item \textbf{Cub3D} --- moteur 3D temps réel par raycasting en C (textures, parsing de cartes, mémoire validée Valgrind).
-\end{itemize}
-
-\Section{Formation}
-\Entry{42 Paris (réseau 42)}{2022 --- 2027 (prévu)}
-  {Certification RNCP Niveau 7 --- Génie Logiciel}{Paris, France}
-\begin{itemize}
-  \item Coordination de 3 équipes projet agiles de 5 à 7 personnes.
-  \item Cursus 42 commencé à 1337 (UM6P) au Maroc, puis transfert à 42 Paris.
-\end{itemize}
+\Section{Langues}
+{\small Français (courant)\dotsep Anglais (professionnel)\dotsep Arabe (langue maternelle)\par}
 
 \end{document}
