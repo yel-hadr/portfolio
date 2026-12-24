@@ -10,74 +10,73 @@
 \hypersetup{pdftitle={Youssef El Hadraoui - Resume}, pdflang={en-GB}}
 
 \begin{document}
-\Header{Backend \& DevOps Engineer\dotsep Python / Django / Kubernetes}
-  {Paris, France\dotsep Seeking a work-study contract\dotsep Available now}
+
+\Header{Internship or apprenticeship (alternance)\dotsep Backend / DevOps Developer}
+  {Student at 42 Paris (Master's level, in progress)\dotsep Paris, France\dotsep Available now}
 
 \Section{Profile}
-Software engineer focused on backend and infrastructure, student at 42 Paris (42 Network). I design
-multi-tenant SaaS platforms in Django/Python and run them end to end, from application architecture
-to Kubernetes, GitOps and observability. Looking for a work-study contract in backend or DevOps.
+I build and run the backend of a multi-tenant SaaS platform in production: Django, PostgreSQL, Kubernetes,
+observability. I am looking for an internship or
+an apprenticeship in a backend or DevOps team.
+
+\Section{Education}
+\Entry{42 Paris (42 Network)}{RNCP level 7 qualification (Master's level), in progress}{2022 -- 2027 (expected)}{Paris}
+\begin{itemize}
+  \item Began the 42 curriculum at 1337 (UM6P, 42 Network) in Morocco, then transferred to 42 Paris.
+  \item Coordinated 3 agile project teams of 5 to 7 people.
+\end{itemize}
 
 \Section{Professional experience}
-\Entry{Legaliox --- Regulatory Compliance SaaS Platform}{2025 --- present}
-  {Project Manager \& Backend / DevOps Engineer\dotsep Team of 6 (freelance)}{Morocco}
+\Entry{Backend / DevOps Developer and Project Manager}
+  {Legaliox, regulatory compliance SaaS platform}{2025 -- present}{Freelance, Morocco}
 \begin{itemize}
-  \item Leading the 6-person team (scoping, work breakdown, coordination) while building the backend.
-  \item Designed the \textbf{multi-tenant architecture with PostgreSQL schema isolation}
-    (\texttt{django-tenants}) and \textbf{200+ REST endpoints} in Django 5 / Django Ninja / Pydantic v2,
-    layered as routes--schemas--services.
-  \item Built the \textbf{10 domain modules} (regulatory watch, compliance evaluations, risk scoring, audits,
-    rule-engine-driven notifications) with asynchronous processing on \textbf{Celery + Redis}.
-  \item Secured the platform with JWT, 2FA, RBAC and object-level permissions; audited the
-    authorization layer and fixed its \textit{fail-open} decorators.
-  \item Built a pytest suite of \textbf{15,000+ tests at 85\% coverage}, run in GitHub Actions CI.
-  \item Migrated the production platform from Docker Compose to \textbf{k3s} with \textbf{GitOps (Argo CD)}: Django API, Celery
-    workers, Redis, PostgreSQL, frontend behind an NGINX CDN, \textbf{Prometheus / Loki / Grafana}.
+  \item Developed the backend and led the team of 6: scoping, work breakdown, coordination.
+  \item Developed \textbf{10 domain modules} to track regulatory obligations: regulatory watch, compliance
+    assessments, risk scoring, audits, rule-engine-driven notifications; background jobs with Celery and Redis.
+  \item Designed the \textbf{multi-tenant architecture} (one PostgreSQL schema per client, django-tenants) and
+    \textbf{200+ REST endpoints} with Django 5, Django Ninja and Pydantic v2.
+  \item Moved production (API, Celery workers, PostgreSQL, Redis, frontend) from Docker Compose to
+    \textbf{Kubernetes (k3s) with GitOps (Argo CD)}; monitoring with Prometheus, Loki and Grafana.
+  \item Security: JWT, 2FA, RBAC, object-level permissions; audited the authorisation layer and fixed
+    \textit{fail-open} permission decorators (access granted on error).
+  \item Built a pytest suite of \textbf{15,000+ tests with 85\% coverage}, run in GitHub Actions CI.
 \end{itemize}
 
-\Entry{WePartner}{May 2025 --- Nov 2025}{Software Engineering Intern}{Morocco}
+\Entry{Software Engineering Intern}{WePartner}{May 2025 -- Nov 2025}{Morocco}
 \begin{itemize}
-  \item Supported the digitalization of the information system of the \textbf{Directorate of Rural
-    Affairs} (Ministry of the Interior): analysed the existing processes and designed the target ones.
-  \item Assessed and developed \textbf{Wefree V2}, a community platform for freelancers.
+  \item Carried out the technical assessment and development of Wefree V2, a community platform for freelancers.
+  \item Supported the digitalisation of the information system of the Directorate of Rural Affairs (Ministry of
+    the Interior, Morocco): analysed existing processes and designed the target ones.
 \end{itemize}
 
-\Entry{Infinitive Byte}{Feb 2025 --- Apr 2025}{Software Engineering Intern}{Tétouan, Morocco}
+\Entry{Software Engineering Intern}{Infinitive Byte}{Feb 2025 -- Apr 2025}{Tétouan, Morocco}
 \begin{itemize}
-  \item Built a real-time data aggregation system (Python, Redis) and a Django admin dashboard that
-    \textbf{cut query times by 65\%}.
-  \item Automated deployments with GitHub Actions and set up Grafana / Prometheus monitoring.
+  \item Built real-time data aggregation (Python, Redis) and a Django admin dashboard;
+    \textbf{query times cut by 65\%}.
+  \item Automated deployments with GitHub Actions; set up Grafana and Prometheus monitoring.
+\end{itemize}
+
+\Section{Projects at 42 (code on GitHub) and technical posts}
+\begin{itemize}
+  \item \Project{https://github.com/yel-hadr/cloud-1_42}{Cloud-1}: one-command deployment of WordPress / MariaDB to AWS; Terraform
+    (VPC, EC2), idempotent Ansible, encrypted secrets (ansible-vault), auto-renewed TLS certificate.
+  \item \Project{https://github.com/yel-hadr/-Inception-of-Things}{Inception-of-Things}: two-node K3s cluster
+    (Vagrant), Traefik routing, then K3d with Argo CD deploying from a self-hosted Gitea.
+  \item \Project{https://github.com/yel-hadr/Bgp-At-Doors-of-Autonomous-Systems-}{BADASS}: data-centre network;
+    VXLAN overlays, BGP EVPN control plane, FRRouting.
+  \item \Project{https://github.com/yel-hadr/Transcendence}{Transcendence}: containerised Django/JS web app;
+    real-time multiplayer game (WebSockets), tournaments, chat.
+  \item \Project{https://yel-hadr.github.io/blog/}{Technical posts}: django-tenants with PgBouncer, Argo CD, Loki,
+    Terraform, VXLAN (yel-hadr.github.io/blog).
 \end{itemize}
 
 \Section{Technical skills}
-\begin{Skills}
-  Programming   & Python, C/C++, JavaScript, Bash, SQL \\
-  Backend       & Django, Django Ninja, Pydantic, FastAPI, Celery, REST APIs\dotsep PostgreSQL, Redis, MariaDB \\
-  DevOps        & Docker, Kubernetes (k3s, k3d), Argo CD / GitOps, Terraform, Ansible, Vagrant, GitHub Actions, NGINX, Gunicorn, AWS, DigitalOcean \\
-  Observability & Grafana, Loki, Promtail / Alloy, Prometheus, structured JSON logging \\
-  Quality       & pytest, factory-boy, coverage, Black, flake8, Git, GDB \\
-  Languages     & Arabic (native)\dotsep French (fluent)\dotsep English (professional) \\
-\end{Skills}
+\Skill{Programming}{Python, SQL, Bash, JavaScript, C/C++}
+\Skill{Backend}{Django, Django Ninja, FastAPI, Pydantic, Celery, REST APIs, PostgreSQL, Redis, MariaDB, pytest}
+\Skill{DevOps}{Linux, Git, Docker, Kubernetes (k3s, k3d), Helm, Argo CD (GitOps), GitHub Actions CI/CD, Terraform, Ansible, AWS, DigitalOcean, NGINX}
+\Skill{Networking and observability}{VXLAN, BGP EVPN; Prometheus, Grafana, Loki, Alloy}
 
-\Section{Projects}
-\begin{itemize}
-  \item \textbf{Inception-of-Things} --- multi-node \textbf{K3s} on Vagrant, Traefik routing, then K3d with
-    \textbf{Argo CD} deploying from a self-hosted Gitea.
-  \item \textbf{Cloud-1} --- WordPress / MariaDB on \textbf{AWS}, provisioned with Terraform and
-    configured with Ansible.
-  \item \textbf{BADASS} --- data-center network: \textbf{VXLAN} overlays, \textbf{BGP EVPN} control plane, FRRouting.
-  \item \textbf{Transcendence} --- containerized full-stack Django/JS app: real-time multiplayer game (WebSockets), tournaments, chat.
-  \item \textbf{This portfolio} --- React / Three.js; CI gated on dependency audit, lint and Lighthouse,
-    a GitHub Actions status monitor every 30 min with Grafana metrics, a serverless contact API.
-  \item \textbf{Cub3D} --- real-time raycasting 3D engine in C (textures, map parsing, Valgrind-clean).
-\end{itemize}
-
-\Section{Education}
-\Entry{42 Paris (42 Network)}{2022 --- 2027 (expected)}
-  {RNCP Level 7 Certification --- Software Engineering}{Paris, France}
-\begin{itemize}
-  \item Coordinated 3 agile project teams of 5--7 people.
-  \item Began the 42 curriculum at 1337 (UM6P) in Morocco, then transferred to 42 Paris.
-\end{itemize}
+\Section{Languages}
+{\small French (fluent)\dotsep English (professional)\dotsep Arabic (native)\par}
 
 \end{document}
