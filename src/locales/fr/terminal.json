@@ -90,7 +90,7 @@
   },
   "whoami": {
     "name": "{name}, alias {alias}",
-    "oneLiner": "Ingénieur logiciel orienté backend et infrastructure (42 Paris, réseau 42)."
+    "oneLiner": "À la recherche d’un stage ou d’une alternance dans une équipe backend ou DevOps, disponible dès maintenant."
   },
   "about": {
     "title": "À propos",
@@ -120,7 +120,11 @@
       },
       {
         "label": "DevOps & cloud",
-        "items": "Docker, Kubernetes (K3s), Argo CD / GitOps, GitHub Actions, Nginx, Gunicorn, Linux · AWS, DigitalOcean, Terraform, Ansible"
+        "items": "Docker, Kubernetes (K3s, K3d), Helm, Argo CD / GitOps, GitHub Actions, Nginx, Gunicorn, Linux · AWS, DigitalOcean, Terraform, Ansible"
+      },
+      {
+        "label": "Réseau",
+        "items": "VXLAN, BGP EVPN"
       },
       {
         "label": "Observabilité",

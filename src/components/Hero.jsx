@@ -63,7 +63,7 @@ const Hero = ({ onEnterGame }) => {
         animate='show'
         // Two columns from md (a tablet has room beside the name); on a short, wide screen (a phone
         // held sideways) a small portrait and tighter spacing keep the name and actions in view
-        className={`${styles.container} grid w-full items-center gap-10 pb-16 pt-28 md:grid-cols-[1fr_auto] md:gap-10 lg:gap-16 short:grid-cols-[1fr_auto] short:gap-8 short:pb-6 short:pt-20`}
+        className={`${styles.container} grid w-full items-center gap-8 pb-16 pt-28 md:grid-cols-[1fr_auto] md:gap-10 lg:gap-16 short:grid-cols-[1fr_auto] short:gap-8 short:pb-6 short:pt-18`}
       >
         <m.figure
           variants={reveal(0, { fade: false })}
@@ -119,21 +119,31 @@ const Hero = ({ onEnterGame }) => {
             ))}
             <m.span
               variants={reveal()}
-              className='mt-3 block text-2xl font-semibold tracking-normal text-foreground-muted sm:text-3xl'
+              className='mt-3 block text-2xl font-semibold tracking-normal text-foreground-muted sm:text-3xl short:mt-1'
             >
               ({person.alias})
             </m.span>
           </m.h1>
-          <m.p variants={reveal()} className={`${styles.heroSubText} mt-6 text-pretty short:mt-3`}>
+          <m.p
+            variants={reveal()}
+            className={`${styles.heroSubText} mt-5 text-pretty sm:mt-6 short:mt-2`}
+          >
             {t('person.title')}
+          </m.p>
+          {/* What the owner is looking for now: recruiters read it before any button */}
+          <m.p
+            variants={reveal()}
+            className='mt-2 text-pretty text-base font-semibold text-foreground sm:text-lg sm:leading-7 short:mt-0.5 short:text-base short:leading-6'
+          >
+            {t('person.seeking')}
           </m.p>
 
           {/* Two buttons, the projects first, and a plain link to get in touch beside them, or under
               them where the column is too narrow. The pair never splits: stacked at one width, side by
               side from xl. Game Mode is a small dashed chip under them, a side door
               rather than a fourth call to action */}
-          <m.div variants={reveal()} className='mt-10 short:mt-5'>
-            <div className='flex flex-wrap items-center gap-x-6 gap-y-3'>
+          <m.div variants={reveal()} className='mt-6 sm:mt-10 short:mt-3'>
+            <div className='flex flex-wrap items-center gap-x-6 gap-y-3 short:gap-y-2.5'>
               {/* Side by side only where the column has room for both on one line each: from xl
                   (the résumé bar names both languages; below xl, beside the projects button, the
                   pair wrapped and both buttons grew to 68 px) */}

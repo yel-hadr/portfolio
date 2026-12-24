@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Youssef El Hadraoui | Portfolio",
-    "description": "Youssef El Hadraoui (Jebril), Software Engineer in cloud infrastructure and DevOps: experience, projects, education and contact."
+    "description": "Youssef El Hadraoui (Jebril), backend and DevOps developer, student at 42 Paris, looking for an internship or apprenticeship: experience, projects and resume."
   },
   "skipLink": "Skip to content",
   "nav": {
@@ -29,8 +29,9 @@
     "menu": "Menu"
   },
   "person": {
-    "title": "Software Engineer | Cloud Infrastructure & DevOps",
-    "summary": "Software Engineer specializing in multi-tenant backend architecture, cloud infrastructure, and DevOps automation. Proven experience in designing multi-tenant SaaS backends, implementing GitOps delivery pipelines, and managing containerized environments. Passionate about automating server setups, observability, and integrating AI coding assistants into modern development workflows."
+    "title": "Backend / DevOps Developer | Student at 42 Paris",
+    "seeking": "Looking for an internship or apprenticeship, available now",
+    "summary": "I build and run the backend of a multi-tenant SaaS platform in production: Django, PostgreSQL, Kubernetes, observability. As a student at 42 Paris, I am looking for an internship or an apprenticeship (alternance) in a backend or DevOps team. Available now, flexible length."
   },
   "hero": {
     "seeProjects": "See my projects",
@@ -70,19 +71,20 @@
     "lead": "Where I build backends and the infrastructure they run on.",
     "items": {
       "legaliox": {
-        "title": "Project Manager & Backend / DevOps Engineer",
-        "date": "2025 – Present",
+        "title": "Backend / DevOps Developer and Project Manager",
+        "date": "2025 – Present · Freelance, Morocco",
         "points": [
-          "Lead the backend of Legaliox, a multi-tenant legal SaaS platform.",
-          "Design and build the API and its business logic for every tenant.",
-          "Run the DevOps infrastructure the platform is built, shipped and hosted on."
+          "Main backend developer (over 90% of commits) of Legaliox, a regulatory compliance SaaS platform; led the team of 6.",
+          "REST API with 900+ endpoints, about 600 of them my own work (Django 6, Django Ninja, Pydantic v2), on a multi-tenant architecture: one PostgreSQL schema per client.",
+          "Moved production from Docker Compose to Kubernetes (k3s); 400+ GitOps deployments with Argo CD, monitoring with Prometheus, Loki and Grafana.",
+          "19,000+ pytest tests, 92% line coverage; CI cut from 90 to about 35 min with 3 times as many tests."
         ]
       },
       "wepartner": {
         "title": "Software Engineering Intern",
         "date": "May 2025 – Nov 2025",
         "points": [
-          "Supported the digitalization of the information system of the Directorate of Rural Affairs (Ministry of the Interior): as-is analysis and target process design.",
+          "Supported the digitalization of the information system of the Directorate of Rural Affairs (Ministry of the Interior, Morocco): as-is analysis and target process design.",
           "Technical assessment and development of Wefree V2, a community platform for freelancers."
         ]
       },
@@ -175,7 +177,7 @@
     "items": {
       "school42": {
         "school": "42 Paris (42 Network)",
-        "degree": "RNCP Level 7, Software Engineering",
+        "degree": "RNCP level 7 qualification (Master’s level), in progress",
         "date": "2022 – 2027 (Expected)",
         "points": [
           "Peer-to-peer, project-based curriculum: C and C++, UNIX processes and signals, networking, graphics and containers with Docker.",
@@ -186,7 +188,7 @@
   },
   "contact": {
     "title": "Contact me.",
-    "lead": "Have a question or an opportunity? Send me a message.",
+    "lead": "An internship, an apprenticeship or a question? Send me a message.",
     "emailLead": "Prefer email?",
     "required": "All fields are required.",
     "name": "Name",

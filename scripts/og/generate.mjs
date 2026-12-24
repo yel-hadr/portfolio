@@ -46,12 +46,12 @@ const escapeHtml = (text) =>
 const dataUrl = async (path, type) =>
   `data:${type};base64,${(await readFile(resolve(ROOT, path))).toString('base64')}`;
 
-// The `:root` block of src/index.css is the dark theme, the site's default look
+// The `:root, .scheme-dark` block of src/index.css is the dark theme, the site's default look
 const darkTokens = async () => {
   const css = await readFile(resolve(ROOT, 'src/index.css'), 'utf8');
-  // `:root, .scheme-dark {`: the dark block also styles the dark islands
-  const block = css.match(/:root\b[^{[]*\{([^}]*)\}/)?.[1];
-  if (!block) throw new Error('No :root block in src/index.css');
+  // By its whole selector: a bare `:root` block, without colors, comes before it
+  const block = css.match(/:root,\s*\.scheme-dark\s*\{([^}]*)\}/)?.[1];
+  if (!block) throw new Error('No `:root, .scheme-dark` block in src/index.css');
   return block
     .split('\n')
     .map((line) => line.trim())
@@ -73,7 +73,7 @@ const main = async () => {
   const constants = await readFile(resolve(ROOT, 'src/constans/index.js'), 'utf8');
   const name = constants.match(/name:\s*'([^']+)',\s*\n\s*alias:/)?.[1];
   if (!name) throw new Error('person.name not found in src/constans/index.js');
-  // "Software Engineer | Cloud ..." breaks after the bar, not anywhere in the line
+  // "Backend / DevOps Developer | Student ..." breaks after the bar, not anywhere in the line
   const title = escapeHtml(core.person.title).replace(/\s*\|\s*/, ' |<br />');
 
   const template = await readFile(resolve(import.meta.dirname, 'card.html'), 'utf8');
