@@ -5,3 +5,5 @@
 *.pdf
 # The stage and alternance versions, kept for the owner to send
 !pdf/*.pdf
+# The versions with a photo (photo/build.mjs), kept for the same reason
+!photo/*.pdf
