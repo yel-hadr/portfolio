@@ -9,7 +9,7 @@
 // Playwright is not a project dependency: see scripts/og/generate.mjs for the ways to provide it
 // (node_modules, or the folder named by PLAYWRIGHT_DIR).
 import { createRequire } from 'node:module';
-import { readFile } from 'node:fs/promises';
+import { readFile, writeFile } from 'node:fs/promises';
 import { resolve } from 'node:path';
 
 const HERE = import.meta.dirname;
@@ -208,6 +208,8 @@ const main = async () => {
     .concat(style)
     .join('\n');
   const browser = await loadPlaywright().chromium.launch();
+  const pdfs = [];
+  let fits = true;
   try {
     for (const [lang, { source, out }] of Object.entries(DOCS)) {
       const tex = String(await read(`resume/${source}.tex`));
@@ -237,16 +239,16 @@ const main = async () => {
           })
         );
         const file = `${out}${suffix}.pdf`;
-        await tab.pdf({
-          path: resolve(HERE, file),
+        const pdf = await tab.pdf({
           preferCSSPageSize: true,
           printBackground: true,
           tagged: true,
         });
+        pdfs.push([file, pdf]);
         console.log(`${file}: ${left[0]} mm left in the text, ${left[1]} mm in the side column`);
         if (Math.min(...left) < 0) {
           console.error('  too long for one page');
-          process.exitCode = 1;
+          fits = false;
         }
         await tab.close();
       }
@@ -254,6 +256,9 @@ const main = async () => {
   } finally {
     await browser.close();
   }
+  // All six or none: a page that overflows, or a failure above, leaves the last good set in place
+  if (!fits) throw new Error('Nothing written: shorten the text or tighten style.css');
+  await Promise.all(pdfs.map(([file, pdf]) => writeFile(resolve(HERE, file), pdf)));
 };
 
 main().catch((error) => {
