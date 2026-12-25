@@ -25,7 +25,7 @@ export const person = {
   name: 'Youssef El Hadraoui',
   alias: 'Jebril',
   email: 'youssefelhadraoui99@gmail.com',
-  linkedin: 'https://www.linkedin.com/in/youssef-el-hadraoui',
+  linkedin: 'https://www.linkedin.com/in/youssef-el-hadraoui-a5516626a',
   github: 'https://github.com/yel-hadr',
   // The resume's URL in each language, resolved against Vite's base path. The visitor picks
   // either: ResumeLink offers the page's language first and the other beside it
