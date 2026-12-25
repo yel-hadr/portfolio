@@ -177,7 +177,7 @@
     "items": {
       "school42": {
         "school": "42 Paris (réseau 42)",
-        "degree": "Titre RNCP niveau 7 (Bac+5), en préparation",
+        "degree": "Expert en architecture informatique, titre RNCP niveau 7 (Bac+5), en préparation",
         "date": "2022 – 2027 (prévu)",
         "points": [
           "Cursus entre pairs, par projets : C et C++, processus et signaux UNIX, réseau, graphisme et conteneurs avec Docker.",
